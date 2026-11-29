@@ -25,12 +25,12 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Revvity | Software Engineer Intern - In Vivo Imaging | Morrisville, NC | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Rolling / check site
 ✅ [OPEN] | APEX Analytix | Software Engineer Intern - Platform Tooling | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) | Rolling / check site
 ✅ [OPEN] | State Employees' Credit Union | Product Strategy Business Intelligence Analyst Intern | North Carolina | [Apply](https://ncsecu.wd1.myworkdayjobs.com/secu/job/North-Carolina/Intern---Product-Strategy-Business-Intelligence-Analyst_JR-16978) | Rolling / check site
-✅ [OPEN] | Advance Auto Parts | Data Science Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Gi) | Rolling / check site
 ✅ [OPEN] | Richmond National | Cyber Security Intern | Glen Allen, VA | [Apply](https://go.vansh.nyc/1Lu) | Rolling / check site
 ✅ [OPEN] | Elevance Health | Clinical Analytics Intern | Richmond, VA | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775) | Rolling / check site
 ✅ [OPEN] | Aerospace Corporation | Machine Learning Engineer Undergrad Intern | El Segundo, CA; Chantilly, VA | [Apply](https://go.vansh.nyc/1Jh) | Rolling / check site
 ✅ [OPEN] | Genworth | Data Analytics Intern | Richmond, VA | [Apply](https://go.vansh.nyc/1Jc) | Rolling / check site
 ✅ [OPEN] | QinetiQ | Software Engineer Intern | Fort Belvoir, VA | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) | Rolling / check site
+✅ [OPEN] | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | [Apply](https://go.vansh.nyc/1Hq) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
