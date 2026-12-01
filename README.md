@@ -11,6 +11,8 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | AT&T | Cybersecurity Intern | Middletown, NJ; Dallas, TX; Charlotte, NC | [Apply](https://go.vansh.nyc/1MC) | Rolling / check site
+✅ [OPEN] | Cisco | Data Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1Mm) | Rolling / check site
 ✅ [OPEN] | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | [Apply](https://go.vansh.nyc/1KR) | Rolling / check site
 ✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414444) | Rolling / check site
 ✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414436) | Rolling / check site
@@ -23,14 +25,12 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Carrier Global | Software & Controls Engineering Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1Js) | Rolling / check site
 ✅ [OPEN] | Cisco | Security Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1JA) | Rolling / check site
 ✅ [OPEN] | Revvity | Software Engineer Intern - In Vivo Imaging | Morrisville, NC | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Rolling / check site
-✅ [OPEN] | APEX Analytix | Software Engineer Intern - Platform Tooling | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/0ab75bb7-08ee-403a-bbe5-3937bb948b19) | Rolling / check site
-✅ [OPEN] | State Employees' Credit Union | Product Strategy Business Intelligence Analyst Intern | North Carolina | [Apply](https://ncsecu.wd1.myworkdayjobs.com/secu/job/North-Carolina/Intern---Product-Strategy-Business-Intelligence-Analyst_JR-16978) | Rolling / check site
+✅ [OPEN] | Nightwing | Cyber Engineering Intern | Greenville, SC | [Apply](https://go.vansh.nyc/1Mj) | Rolling / check site
+✅ [OPEN] | Nucor | Software Engineer Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1Mc) | Rolling / check site
+✅ [OPEN] | BCM One | AI Automation Intern | Grand Rapids, MI; Alpharetta, GA; Blue Bell, PA; Herndon, VA | [Apply](https://bcmone.bamboohr.com/careers/628/) | Rolling / check site
+✅ [OPEN] | CrowdStrike | AI Research Intern - Launch | Austin, TX; Redmond, WA; Arlington County, Arlington, VA; Sunnyvale, CA | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599) | Rolling / check site
+✅ [OPEN] | Nightwing Intelligence Solutions | Cyber Engineer Intern | Sterling, VA | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) | Rolling / check site
 ✅ [OPEN] | Richmond National | Cyber Security Intern | Glen Allen, VA | [Apply](https://go.vansh.nyc/1Lu) | Rolling / check site
-✅ [OPEN] | Elevance Health | Clinical Analytics Intern | Richmond, VA | [Apply](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775) | Rolling / check site
-✅ [OPEN] | Aerospace Corporation | Machine Learning Engineer Undergrad Intern | El Segundo, CA; Chantilly, VA | [Apply](https://go.vansh.nyc/1Jh) | Rolling / check site
-✅ [OPEN] | Genworth | Data Analytics Intern | Richmond, VA | [Apply](https://go.vansh.nyc/1Jc) | Rolling / check site
-✅ [OPEN] | QinetiQ | Software Engineer Intern | Fort Belvoir, VA | [Apply](https://careers-qinetiqus.icims.com/jobs/12880/job?mobile=true&needsRedirect=false) | Rolling / check site
-✅ [OPEN] | CornerStone Partners | AI and Automation Intern | Charlottesville, VA | [Apply](https://go.vansh.nyc/1Hq) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
