@@ -11,6 +11,10 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | Bandwidth | Data Platform Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) | Rolling / check site
+✅ [OPEN] | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Nx) | Rolling / check site
+✅ [OPEN] | Genworth | Software Engineering Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1NF) | Rolling / check site
+✅ [OPEN] | Veradigm | Product Management Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Rolling / check site
 ✅ [OPEN] | AT&T | Cybersecurity Intern | Middletown, NJ; Dallas, TX; Charlotte, NC | [Apply](https://go.vansh.nyc/1MC) | Rolling / check site
 ✅ [OPEN] | Cisco | Data Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1Mm) | Rolling / check site
 ✅ [OPEN] | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | [Apply](https://go.vansh.nyc/1KR) | Rolling / check site
@@ -27,10 +31,6 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Revvity | Software Engineer Intern - In Vivo Imaging | Morrisville, NC | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Rolling / check site
 ✅ [OPEN] | Nightwing | Cyber Engineering Intern | Greenville, SC | [Apply](https://go.vansh.nyc/1Mj) | Rolling / check site
 ✅ [OPEN] | Nucor | Software Engineer Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1Mc) | Rolling / check site
-✅ [OPEN] | BCM One | AI Automation Intern | Grand Rapids, MI; Alpharetta, GA; Blue Bell, PA; Herndon, VA | [Apply](https://bcmone.bamboohr.com/careers/628/) | Rolling / check site
-✅ [OPEN] | CrowdStrike | AI Research Intern - Launch | Austin, TX; Redmond, WA; Arlington County, Arlington, VA; Sunnyvale, CA | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599) | Rolling / check site
-✅ [OPEN] | Nightwing Intelligence Solutions | Cyber Engineer Intern | Sterling, VA | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294) | Rolling / check site
-✅ [OPEN] | Richmond National | Cyber Security Intern | Glen Allen, VA | [Apply](https://go.vansh.nyc/1Lu) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
