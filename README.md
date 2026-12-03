@@ -11,6 +11,10 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC; Chantilly, VA; Pittsfield, MA; Scottsdale, AZ | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Rolling / check site
+✅ [OPEN] | Arch Capital Group | Digital Product Management Intern | Greensboro, NC | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Rolling / check site
+✅ [OPEN] | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) | Rolling / check site
+✅ [OPEN] | Veradigm | Client Success Analytics Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Rolling / check site
 ✅ [OPEN] | Bandwidth | Data Platform Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) | Rolling / check site
 ✅ [OPEN] | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Nx) | Rolling / check site
 ✅ [OPEN] | Genworth | Software Engineering Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1NF) | Rolling / check site
@@ -18,19 +22,15 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | AT&T | Cybersecurity Intern | Middletown, NJ; Dallas, TX; Charlotte, NC | [Apply](https://go.vansh.nyc/1MC) | Rolling / check site
 ✅ [OPEN] | Cisco | Data Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1Mm) | Rolling / check site
 ✅ [OPEN] | Revvity | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | [Apply](https://go.vansh.nyc/1KR) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414444) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414436) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414452) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414426) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414430) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414448) | Rolling / check site
-✅ [OPEN] | Bandwidth | Software Engineer Intern | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414440) | Rolling / check site
-✅ [OPEN] | Bandwidth Inc. | Software Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1IW) | Rolling / check site
-✅ [OPEN] | Carrier Global | Software & Controls Engineering Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1Js) | Rolling / check site
-✅ [OPEN] | Cisco | Security Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1JA) | Rolling / check site
-✅ [OPEN] | Revvity | Software Engineer Intern - In Vivo Imaging | Morrisville, NC | [Apply](https://revvity.wd103.myworkdayjobs.com/External/job/Morrisville/Software-Engineering-Intern--In-Vivo-Imaging_JR-046080) | Rolling / check site
 ✅ [OPEN] | Nightwing | Cyber Engineering Intern | Greenville, SC | [Apply](https://go.vansh.nyc/1Mj) | Rolling / check site
 ✅ [OPEN] | Nucor | Software Engineer Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1Mc) | Rolling / check site
+✅ [OPEN] | Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) | Rolling / check site
+✅ [OPEN] | IPConfigure | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA | [Apply](https://go.vansh.nyc/1OT) | Rolling / check site
+✅ [OPEN] | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | [Apply](https://go.vansh.nyc/1Pr) | Rolling / check site
+✅ [OPEN] | Towne Family of Companies | Information Security Intern | Suffolk, VA | [Apply](https://go.vansh.nyc/1Rc) | Rolling / check site
+✅ [OPEN] | CACI | Digital Signal Processing Intern | Sterling, VA | [Apply](https://go.vansh.nyc/1NI) | Rolling / check site
+✅ [OPEN] | QTS | Software Engineering & DevOps Intern | Ashburn, VA | [Apply](https://go.vansh.nyc/1Nv) | Rolling / check site
+✅ [OPEN] | QTS | Software Engineering & DevOps Intern | Ashburn, VA | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
