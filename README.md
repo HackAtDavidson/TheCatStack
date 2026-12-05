@@ -13,6 +13,10 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
 ✅ [OPEN] | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC; Chantilly, VA; Pittsfield, MA; Scottsdale, AZ | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Rolling / check site
 ✅ [OPEN] | Trane Technologies | BrainBox AI Intern | Montreal, Canada | [Apply](https://go.vansh.nyc/1Ru) | Rolling / check site
+✅ [OPEN] | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1SR) | Rolling / check site
+✅ [OPEN] | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1T6) | Rolling / check site
+✅ [OPEN] | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | [Apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) | Rolling / check site
+✅ [OPEN] | Skanska | Data Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1SZ) | Rolling / check site
 ✅ [OPEN] | Arch Capital Group | Digital Product Management Intern | Greensboro, NC | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134) | Rolling / check site
 ✅ [OPEN] | Langan Engineering & Environmental Services | GIS Intern Co-op - GIS | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) | Rolling / check site
 ✅ [OPEN] | Veradigm | Client Success Analytics Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Client-Success-Analytics-Intern_JR11224) | Rolling / check site
@@ -27,10 +31,6 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) | Rolling / check site
 ✅ [OPEN] | CoStar Group | Data Science Intern | Richmond, VA | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1) | Rolling / check site
 ✅ [OPEN] | Visa | Associate Cybersecurity Engineer Intern | Ashburn, VA | [Apply](https://go.vansh.nyc/1Sj) | Rolling / check site
-✅ [OPEN] | General Dynamics Information Technology | Software Development Intern | Falls Church, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1) | Rolling / check site
-✅ [OPEN] | Bloomberg Industry Group | Engineer Intern - AI Enablement | Arlington County, Arlington, VA | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---AI-Enablement_145846) | Rolling / check site
-✅ [OPEN] | IPConfigure | Quality Assurance Intern, Browser-based Video Surveillance System | Norfolk, VA | [Apply](https://go.vansh.nyc/1OT) | Rolling / check site
-✅ [OPEN] | TMEIC Corporation Americas | Applications, AI and Machine Learning Intern | Roanoke, VA | [Apply](https://go.vansh.nyc/1Pr) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
