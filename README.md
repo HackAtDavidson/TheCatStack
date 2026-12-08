@@ -13,6 +13,7 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
 ✅ [OPEN] | General Dynamics Mission Systems | Enterprise Software Asset Management Data Quality Intern | McLeansville, NC; Chantilly, VA; Pittsfield, MA; Scottsdale, AZ | [Apply](https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false) | Rolling / check site
 ✅ [OPEN] | Trane Technologies | BrainBox AI Intern | Montreal, Canada | [Apply](https://go.vansh.nyc/1Ru) | Rolling / check site
+✅ [OPEN] | Ally Financial | Technology Intern, Software Engineering | Detroit, MI; Charlotte, NC | [Apply](https://go.vansh.nyc/1UN) | Rolling / check site
 ✅ [OPEN] | State of North Carolina | Environmental Science Intern | North Carolina | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) | Rolling / check site
 ✅ [OPEN] | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1SR) | Rolling / check site
 ✅ [OPEN] | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1T6) | Rolling / check site
@@ -26,11 +27,10 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Bandwidth Inc. | Data Platform Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Nx) | Rolling / check site
 ✅ [OPEN] | Genworth | Software Engineering Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1NF) | Rolling / check site
 ✅ [OPEN] | Veradigm | Product Management Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252) | Rolling / check site
-✅ [OPEN] | CoStar Group | Product Intern | Richmond, VA | [Apply](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1) | Rolling / check site
-✅ [OPEN] | Iridium Communications | Product Management (Sales & Marketing) Intern | McLean, VA | [Apply](https://go.vansh.nyc/1Uh) | Rolling / check site
-✅ [OPEN] | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-AI-and-Data-Analyst-Intern---Falls-Church-VA_R10263262) | Rolling / check site
-✅ [OPEN] | PNC Financial Services | Data, Modeling, and Analytics Intern - Modeling | Tysons, VA; Pittsburgh, PA; East Brunswick, NJ | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/NJ---East-Brunswick/Data--Modeling--and-Analytics-Undergraduate-Intern_R243877-1) | Rolling / check site
-✅ [OPEN] | Bloomberg Industry Group | Engineering Intern - News Automation | Arlington County, Arlington, VA | [Apply](https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017) | Rolling / check site
+✅ [OPEN] | Booz Allen | Corporate Growth AI & Data Intelligence Intern | McLean, VA | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | Rolling / check site
+✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ; Arlington, VA | [Apply](https://go.vansh.nyc/1UY) | Rolling / check site
+✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ; Arlington County, Arlington, VA | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) | Rolling / check site
+✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ; Arlington County, Arlington, VA | [Apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
