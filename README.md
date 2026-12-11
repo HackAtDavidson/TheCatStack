@@ -11,6 +11,9 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | Analog Devices | Design Verification Engineer Intern | Wilmington, MA; Durham, NC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) | Rolling / check site
+✅ [OPEN] | LabCorp | Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics | Research Triangle Park, Durham, NC; Burlington, NC | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | Rolling / check site
+✅ [OPEN] | State of North Carolina | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) | Rolling / check site
 ✅ [OPEN] | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) | Rolling / check site
 ✅ [OPEN] | Lowes Foods Grocery Stores | Data Analytics Intern - Merchandising - Trend Development | Winston-Salem, NC | [Apply](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) | Rolling / check site
 ✅ [OPEN] | Ally Financial | Technology Intern, Software Engineering | Detroit, MI; Charlotte, NC | [Apply](https://go.vansh.nyc/1UN) | Rolling / check site
@@ -20,17 +23,14 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Intact Insurance Specialty Solutions | Cybersecurity Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Tu) | Rolling / check site
 ✅ [OPEN] | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | [Apply](https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354) | Rolling / check site
 ✅ [OPEN] | Skanska | Data Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1SZ) | Rolling / check site
+✅ [OPEN] | ABB | Computer Engineering Intern | Greenville, SC | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883) | Rolling / check site
 ✅ [OPEN] | Proterra | Cybersecurity Intern | Greer, SC | [Apply](https://go.vansh.nyc/1WG) | Rolling / check site
-✅ [OPEN] | M.C. Dean | Software Engineer Intern | Tysons, VA | [Apply](https://go.vansh.nyc/1Wr) | Rolling / check site
-✅ [OPEN] | M.C. Dean | Software Engineer Intern | Tysons, VA | [Apply](https://careers.mcdean.com/jobs/35389?icims=1&lang=en-us) | Rolling / check site
-✅ [OPEN] | QTS | Software Product Development Intern | Ashburn, VA | [Apply](https://go.vansh.nyc/1VY) | Rolling / check site
-✅ [OPEN] | QTS | Software Product Development Intern | Ashburn, VA | [Apply](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) | Rolling / check site
-✅ [OPEN] | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | [Apply](https://go.vansh.nyc/1VT) | Rolling / check site
-✅ [OPEN] | Systems Planning and Analysis | Full Stack AI Developer Intern | Alexandria, VA | [Apply](https://spa.jibeapply.com/jobs/25121?icims=1&lang=en-us) | Rolling / check site
-✅ [OPEN] | Booz Allen | Corporate Growth AI & Data Intelligence Intern | McLean, VA | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Corporate-Growth-AI---Data-Intelligence-Intern_R0254911) | Rolling / check site
-✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel, NJ; Arlington, VA | [Apply](https://go.vansh.nyc/1UY) | Rolling / check site
-✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ; Arlington County, Arlington, VA | [Apply](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq) | Rolling / check site
-✅ [OPEN] | Innovative Defense Technologies | AI Software Engineer Intern | Mt Laurel Township, NJ; Arlington County, Arlington, VA | [Apply](https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq) | Rolling / check site
+✅ [OPEN] | Dewberry | GIS Analyst Intern | Richmond, VA | [Apply](https://careers-dewberry.icims.com/jobs/19409/job?mobile=true&needsRedirect=false) | Rolling / check site
+✅ [OPEN] | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Associate Intern | Chantilly, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/Summer-2027-Artificial-Intelligence-Machine-Learning-Associate-Internship_RQ233852) | Rolling / check site
+✅ [OPEN] | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Intern - Defense Agencies | Falls Church, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/XMLNAME-2027-Summer-Intern---Defense-Angencies--AI-ML-_RQ230275-3) | Rolling / check site
+✅ [OPEN] | General Dynamics Information Technology | Artificial Intelligence/Machine Learning Intern, Defense Agencies | Falls Church, VA | [Apply](https://go.vansh.nyc/1Xs) | Rolling / check site
+✅ [OPEN] | General Dynamics Information Technology | Cloud Developer Intern | Falls Church, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) | Rolling / check site
+✅ [OPEN] | General Dynamics Information Technology | Data Analytics Associate Internship | Chantilly, VA | [Apply](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
