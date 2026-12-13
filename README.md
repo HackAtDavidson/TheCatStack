@@ -29,8 +29,8 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | ATSG | Digital Banking Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1Yh) | Rolling / check site
 ✅ [OPEN] | Ally Financial | Technology Intern, Software Engineering | Detroit, MI; Charlotte, NC | [Apply](https://go.vansh.nyc/1UN) | Rolling / check site
 ✅ [OPEN] | State of North Carolina | Environmental Science Intern | North Carolina | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) | Rolling / check site
-✅ [OPEN] | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1SR) | Rolling / check site
-✅ [OPEN] | North Carolina's Electric Cooperatives | Data Analyst Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1T6) | Rolling / check site
+✅ [OPEN] | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1XZ) | Rolling / check site
+✅ [OPEN] | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
