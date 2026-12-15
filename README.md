@@ -11,6 +11,10 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | Baxter International | R&D Software Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1ZH) | Rolling / check site
+✅ [OPEN] | Baxter International | R&D Software Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Rolling / check site
+✅ [OPEN] | Baxter International | Software Systems Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/20S) | Rolling / check site
+✅ [OPEN] | Baxter International | Software Systems Engineer Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Rolling / check site
 ✅ [OPEN] | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1Yn) | Rolling / check site
 ✅ [OPEN] | The Clearing House | Chips Tech Intern | Winston-Salem, NC; NYC | [Apply](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) | Rolling / check site
 ✅ [OPEN] | The Clearing House | Chips Tech Intern | Winston-Salem, NC; New York, NY | [Apply](https://go.vansh.nyc/1YD) | Rolling / check site
@@ -21,16 +25,12 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | The Clearing House | Technology DevOps Intern | New York, NY; Winston-Salem, NC | [Apply](https://go.vansh.nyc/1Yj) | Rolling / check site
 ✅ [OPEN] | Veradigm | Software Development Intern | Raleigh, NC | [Apply](https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Software-Development-Intern_JR11267) | Rolling / check site
 ✅ [OPEN] | Veradigm | Software Development Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1YC) | Rolling / check site
+✅ [OPEN] | Vontier | Product Owner Intern | Raleigh, NC | [Apply](https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987) | Rolling / check site
 ✅ [OPEN] | Analog Devices | Design Verification Engineer Intern | Wilmington, MA; Durham, NC | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966) | Rolling / check site
 ✅ [OPEN] | LabCorp | Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics | Research Triangle Park, Durham, NC; Burlington, NC | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | Rolling / check site
 ✅ [OPEN] | State of North Carolina | Advancing GIS-Based Natural Resource Management for NC State Parks Intern | North Carolina | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) | Rolling / check site
 ✅ [OPEN] | Baxter International | Digital Applications SW-Systems Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) | Rolling / check site
 ✅ [OPEN] | Lowes Foods Grocery Stores | Data Analytics Intern - Merchandising - Trend Development | Winston-Salem, NC | [Apply](https://careers-lowesfoods.icims.com/jobs/144324/job?mobile=true&needsRedirect=false) | Rolling / check site
-✅ [OPEN] | ATSG | Digital Banking Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/1Yh) | Rolling / check site
-✅ [OPEN] | Ally Financial | Technology Intern, Software Engineering | Detroit, MI; Charlotte, NC | [Apply](https://go.vansh.nyc/1UN) | Rolling / check site
-✅ [OPEN] | State of North Carolina | Environmental Science Intern | North Carolina | [Apply](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Environmental-Science-Intern_JR-129650) | Rolling / check site
-✅ [OPEN] | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1XZ) | Rolling / check site
-✅ [OPEN] | Atlas Copco Group | Business Intelligence Intern | Rock Hill, SC | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
