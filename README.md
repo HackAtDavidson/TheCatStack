@@ -15,6 +15,7 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | EPRI | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data & Analytics Intern, Analytics & Data Governance | Greensboro, NC | [Apply](https://go.vansh.nyc/25g) | Rolling / check site
+✅ [OPEN] | Teleflex | Software Engineering Intern | Morrisville, NC | [Apply](https://go.vansh.nyc/25V) | Rolling / check site
 ✅ [OPEN] | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | [Apply](https://go.vansh.nyc/23Z) | Rolling / check site
 ✅ [OPEN] | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) | Rolling / check site
@@ -30,7 +31,6 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Atlas Copco Group | Data Analytics Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/20t) | Rolling / check site
 ✅ [OPEN] | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA; Herndon, VA | [Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Rolling / check site
 ✅ [OPEN] | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Arlington, VA; Herndon, VA | [Apply](https://go.vansh.nyc/25z) | Rolling / check site
-✅ [OPEN] | Apex Clean Energy | Performance Engineering Associate Intern | Charlottesville, VA | [Apply](https://go.vansh.nyc/25s) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
