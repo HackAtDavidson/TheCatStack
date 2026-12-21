@@ -11,6 +11,7 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) | Rolling / check site
 ✅ [OPEN] | Cisco | Software Engineer Full Stack / Backend 1 Intern | Research Triangle Park, Durham, NC; Milpitas, CA; SF; San Jose, CA | [Apply](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) | Rolling / check site
 ✅ [OPEN] | EPRI | Data Science Student Employee Intern - Multiple Teams | Charlotte, NC | [Apply](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Data-Science--Machine-Learning--and-Nondestructive-Evaluation--NDE--Research-Support-Student-Employee_REQ-4213) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data & Analytics Intern - Analytics & Data Governance | Greensboro, NC | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006) | Rolling / check site
@@ -29,8 +30,7 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Savannah River National Laboratory | Undergraduate Software Developer Intern, ASPIRE | Aiken, SC | [Apply](https://go.vansh.nyc/21q) | Rolling / check site
 ✅ [OPEN] | Atlas Copco Group | Data Analytics Intern | Rock Hill, SC | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Data-Analytics-Intern-Rock-Hill,-SC-Sout/1466037633/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Atlas Copco Group | Data Analytics Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/20t) | Rolling / check site
-✅ [OPEN] | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA; Herndon, VA | [Apply](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Rolling / check site
-✅ [OPEN] | Amazon | Junior Software Development Engineer Intern, Junior Developer Program | Arlington, VA; Herndon, VA | [Apply](https://go.vansh.nyc/25z) | Rolling / check site
+✅ [OPEN] | Applied Research Associates | Computational Science Intern | Alexandria, VA | [Apply](https://go.vansh.nyc/26F) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
