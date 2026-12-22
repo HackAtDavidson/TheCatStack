@@ -2,7 +2,7 @@
 
 > A living catalog of opportunities for Hack@Davidson members. Automatic internship listings are limited to undergraduate roles posted within the configured freshness window; community-submitted records remain visible for human review and future cycles.
 
-_Last refreshed: 2026-12-21 by the opportunity collector._
+_Last refreshed: 2026-12-22 by the opportunity collector._
 
 ## Contents
 
@@ -16,7 +16,45 @@ Status is based on the recorded deadline. Verify eligibility, work authorization
 
 Status | Organization | Opportunity | Location | Application | Deadline | Date posted
 --- | --- | --- | --- | --- | --- | ---
+✅ [OPEN] | BEUMER Group | AI Development Intern | Somerset, NJ | [Apply](https://go.vansh.nyc/27o) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA | [Apply](https://go.vansh.nyc/27h) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | [Apply](https://go.vansh.nyc/27t) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Bosch Home Comfort | AI/ML: Foundation Models Intern | Sunnyvale, CA | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168328399) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Bosch Home Comfort | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Centrica | Commercial Analyst Intern | United Kingdom | [Apply](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Centrica | Technology Intern | Reading, UK | [Apply](https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Idaho National Laboratory | Embedded Software Engineering Intern | Idaho Falls, ID | [Apply](https://go.vansh.nyc/27x) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Kodiak Robotics | Software Intern | Mountain View, CA | [Apply](https://go.vansh.nyc/27p) | Rolling / check site | 2026-12-22
+✅ [OPEN] | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH; Birmingham, AL; Dallas, TX; Pittsburgh, PA; Phoenix, AZ; Denver, CO | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1) | Rolling / check site | 2026-12-22
+✅ [OPEN] | PNC Financial Services | Technology Undergraduate Intern | Cleveland, OH; Birmingham, AL; Dallas, TX; Pittsburgh, PA; Phoenix, AZ; Denver, CO | [Apply](https://go.vansh.nyc/27r) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Riddell | AI and Automation Intern | Irving, TX | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Riddell | AI and Automation Intern | Irving, TX | [Apply](https://go.vansh.nyc/27f) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://go.vansh.nyc/27j) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern | Greenville, SC | [Apply](https://go.vansh.nyc/27l) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Production Digitalization Intern, Data/Computer Science | Woodruff, SC | [Apply](https://go.vansh.nyc/27k) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Quality & Data Analytics Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-&-Data-Analytics-Co-Op-(Summer-2027)-Sout/1463511533/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Quality Systems Apex Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Rolls-Royce Motorcars | Software Engineer Co-op, Data/AI | Greenville, SC | [Apply](https://go.vansh.nyc/27i) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Savannah River National Laboratory | Global Security Software Engineer Undergraduate Intern | Aiken, SC | [Apply](https://go.vansh.nyc/27v) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | AFM Software and Data Analytics Development Intern | United States | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Embedded Software Engineer Intern | Shakopee, MN; Longmont, CO | [Apply](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Engineering Intern - Technical Storage Product Analysis | Shakopee, MN; Longmont, CO | [Apply](https://seagatecareers.com/job/Shakopee-Engineering-Intern-Technical-Storage-Product-Analysis-(Summer-2027)-MN/1458316600/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | IT Intern | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Machine Learning Intern | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-AI-Machine-Learning-Intern/1456355900/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Manufacturing Execution Systems Intern | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Physical Intelligence Engineer Intern | Shakopee, MN | [Apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Physical Intelligence Engineering Intern | Shakopee, MN | [Apply](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Research & Development Intern - Maths & Physics | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-Research-&-Development-Intern-(Maths-&-Physics)/1457091600/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | [Apply](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN; Fremont, CA; Shakopee, MN; Remote in USA; Longmont, CO; Edina, MN | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) | Rolling / check site | 2026-12-22
+✅ [OPEN] | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/293543) | Rolling / check site | 2026-12-22
 ✅ [OPEN] | Acima | Cybersecurity Intern | Plano, TX | [Apply](https://go.vansh.nyc/26J) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Acuity | Data & Business Analyst Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/27e) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Acuity | Data & Business Analyst Intern | Atlanta, GA | [Apply](https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Applied Research Associates | Computational Science Intern | Alexandria, VA | [Apply](https://go.vansh.nyc/26F) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Applied Research Associates | Computational Science Intern | Alexandria, VA | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Applied Research Associates | Data Science Intern | Alexandria, VA | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=6c00780a-8285-4087-b87d-e1dc233f1643) | Rolling / check site | 2026-12-21
@@ -25,15 +63,28 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | ASML | Algorithm Apps Engineer Intern | San Jose, CA | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | ASML | Software Engineer Intern | Wilton, CT | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Software-Engineer_J-00362361) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Baxter International | Embedded Software Intern, R&D | Raleigh, NC | [Apply](https://go.vansh.nyc/278) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Baxter International | R&D Intern - Electrical Engineering | Round Lake, IL | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Electrical-Engineering_JR-214560-1) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Baxter International | Research and Development Intern - Embedded Software | Round Lake, IL | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Baxter International | Research and Development Intern, Embedded Software | Round Lake, IL | [Apply](https://go.vansh.nyc/279) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Boise Cascade | Data Integration Intern | Boise, ID | [Apply](https://go.vansh.nyc/275) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | [Apply](https://go.vansh.nyc/273) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | [Apply](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Carlsberg Britvic | Supply Chain Intern | Hemel Hempstead, UK | [Apply](https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Centerfield | Software Engineer Intern | Los Angeles, CA | [Apply](https://go.vansh.nyc/26L) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/27g) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Copart | Software Engineer Intern | Dallas, TX | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Danaher | Hardware Engineer Intern | Vista, CA | [Apply](https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Vista-California-United-States/Hardware-Engineering-Intern_R1324660) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Echo Neurotechnologies | Machine Learning Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/27b) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Echo Neurotechnologies | Machine Learning Intern | SF | [Apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Element Biosciences | Software Development Intern | San Diego, CA | [Apply](https://go.vansh.nyc/271) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Element Biosciences | Software Development Intern | San Diego, CA | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | [Apply](https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Genentech | Summer Intern - Structure & Simulation, AIDD | South SF | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | General Dynamics Information Technology | Data Analytics Associate Intern | Falls Church, VA | [Apply](https://go.vansh.nyc/26K) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | General Motors | Summer Intern - Research and Development, Display Optical Simulation | Warren, MI | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Henry Ford Health | College Data Analytics Intern | Troy, MI | [Apply](https://go.vansh.nyc/26X) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Henry Ford Health | College Intern Data Analytics | Troy, MI | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Henry Ford Health | Data Analytics Intern | Troy, MI | [Apply](https://go.vansh.nyc/26P) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Henry Ford Health | Product Operations Intern - Government Products | Remote in USA; Troy, MI | [Apply](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436) | Rolling / check site | 2026-12-21
@@ -43,15 +94,22 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | Kelvion | People Analytics Intern | Catoosa, OK | [Apply](https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Keyera | Leak Detection Co-op | Calgary, AB, Canada | [Apply](https://keyera.wd10.myworkdayjobs.com/Keyera_Careers/job/Calgary-Suncor-Building/Leak-Detection-Co-op_JR3018) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Marsh | Government Health Consulting Financial Intern | Seattle, WA; Phoenix, AZ; Minneapolis, MN | [Apply](https://mmc.wd1.myworkdayjobs.com/mmc/job/Minneapolis---South-Seventh/Government-Health-Consulting-Financial-Summer-Intern---College-Program-2027_R_362071) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Microchip Technology | Engineering Intern - Product Validation | Chandler, AZ | [Apply](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA; Pittsburgh, PA | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Motional | Engineer Intern, Infrastructure, Data Foundry | Pittsburgh, PA | [Apply](https://go.vansh.nyc/26E) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Motional | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA; Pittsburgh, PA | [Apply](https://go.vansh.nyc/26O) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Motorola Solutions | Front End Software Engineer Intern | Glasgow, UK | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | New Western Acquisitions | Software Development Intern | Irving, TX | [Apply](https://go.vansh.nyc/26M) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | New Western Acquisitions | Software Development Intern | Irving, TX | [Apply](https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Nissan | Customer Loyalty Data Analytics Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433) | Rolling / check site | 2026-12-21
+✅ [OPEN] | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA; United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) | Rolling / check site | 2026-12-21
+✅ [OPEN] | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA | [Apply](https://go.vansh.nyc/27s) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Port Authority NY NJ | Business & Data Analytics Intern | New York, NY | [Apply](https://go.vansh.nyc/26U) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | PURIS | Software Engineer Intern | Minneapolis, MN | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | PURIS | Software Engineer Intern | Minneapolis, MN | [Apply](https://go.vansh.nyc/26N) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Royal Bank of Canada | GenAI Engineer Co-op | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Ryder System | AI Intern | Remote; United States | [Apply](https://go.vansh.nyc/27a) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Samsung | Sales Data Analyst Intern | Plano, TX | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sales-Data-Analyst-Intern_R122815) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Sandia National Laboratories | Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite | Albuquerque, NM | [Apply](https://go.vansh.nyc/26B) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Santander | Digital Product Management Intern | Boston, MA | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Santander | Risk Model Development Intern | Boston, MA | [Apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055) | Rolling / check site | 2026-12-21
@@ -64,13 +122,19 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | SPAICE Technology | Computer Vision Intern | London, UK | [Apply](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | [Apply](https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | SportsMed Physical Therapy | Data & Reporting Analyst Intern | Glen Rock, NJ | [Apply](https://go.vansh.nyc/26Q) | Rolling / check site | 2026-12-21
+✅ [OPEN] | State Street | Software Engineer Intern, AI Engineering Technology | Boston, MA; Quincy, MA | [Apply](https://go.vansh.nyc/272) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA; Quincy, MA | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Takeda | Business Excellence Intern | Round Lake, IL | [Apply](https://go.vansh.nyc/27u) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Tesla | Embedded Software Engineer Intern | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/293546) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Twenty-Six Defense | Embedded Software Engineer Intern | Roanoke, VA | [Apply](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Verkada | Hardware Engineer Co-op | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | Rolling / check site | 2026-12-21
+✅ [OPEN] | Western Midstream | Operations Intern | Longmont, CO | [Apply](https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | Westinghouse Electric Company | Summer Intern - Advanced Sensors | Churchill, PA | [Apply](https://careers.westinghousenuclear.com/job/Pittsburgh-Summer-Intern-Advanced-Sensors-PA-15122/1460307700/?ats=successfactors) | Rolling / check site | 2026-12-21
 ✅ [OPEN] | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) | Rolling / check site | 2026-12-20
 ✅ [OPEN] | AbbVie | Undergraduate Business Technology Solutions Intern, Data & Software Engineering | North Chicago, IL | [Apply](https://go.vansh.nyc/26u) | Rolling / check site | 2026-12-20
 ✅ [OPEN] | iA Financial Group | Investment Data Management and Governance Analyst Student Intern | Montreal, QC, Canada; Québec City, QC, Canada | [Apply](https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/tudiant-e--Analyste--Gestion-et-Gouvernance-de-donnes-d-investissement_JR10028509) | Rolling / check site | 2026-12-20
+✅ [OPEN] | Taleo Social Sourcing | Computational Design Intern | Omaha, NE | [Apply](https://go.vansh.nyc/26W) | Rolling / check site | 2026-12-20
 ✅ [OPEN] | Astera Labs | Signal Integrity Engineer Intern | San Jose, CA | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Chicago Transit Authority | Project and Data Analytics Intern | Chicago, IL | [Apply](https://go.vansh.nyc/26o) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Chicago Transit Authority | Safety Computer Asset/Data Analysis Intern | Chicago, IL | [Apply](https://go.vansh.nyc/26m) | Rolling / check site | 2026-12-19
@@ -80,13 +144,14 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | Code Metal | Research Intern, Formal Methods | Boston, MA | [Apply](https://go.vansh.nyc/26d) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Disney | Site Reliability Engineering Intern | Orlando, FL | [Apply](https://go.vansh.nyc/25T) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX; Miami, FL | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) | Rolling / check site | 2026-12-19
-✅ [OPEN] | Indiana Department of Correction | Governor's Intern, Office of Data and Analytics | Indianapolis, IN | [Apply](https://go.vansh.nyc/26s) | Rolling / check site | 2026-12-19
+✅ [OPEN] | Indiana Department of Health | Governor's Intern, Office of Data and Analytics | Indianapolis, IN | [Apply](https://go.vansh.nyc/26s) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Redwood Research | Empirical Research Intern | Berkeley, CA | [Apply](https://go.vansh.nyc/25Q) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Revolution Medicines | R&D Information Operations Intern, Research Informatics | Redwood City, CA | [Apply](https://go.vansh.nyc/25R) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Saint-Gobain | Manufacturing Data & Business Intelligence Intern | New York, NY | [Apply](https://go.vansh.nyc/26p) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Setpoint Medical Corporation | Software/Firmware Engineering Co-op | Valencia, CA | [Apply](https://go.vansh.nyc/26b) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Spectrum Brands | AI & Automation Development Intern | United States | [Apply](https://go.vansh.nyc/26k) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | SPX Technologies | IT Intern | Brentwood, MO | [Apply](https://go.vansh.nyc/26t) | Rolling / check site | 2026-12-19
+✅ [OPEN] | T-Mobile | CSOC Intern | Bellevue, WA; Overland Park, KS; Frisco, TX | [Apply](https://go.vansh.nyc/27m) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/293527) | Rolling / check site | 2026-12-19
 ✅ [OPEN] | AECOM | Project Support Intern | Austin, TX | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000167898229) | Rolling / check site | 2026-12-18
 ✅ [OPEN] | Aggreko | Software Engineer Intern | Glasgow, UK | [Apply](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) | Rolling / check site | 2026-12-18
@@ -358,6 +423,9 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) | Rolling / check site | 2026-12-17
 ✅ [OPEN] | Vertiv | AI Intern | Huntsville, AL | [Apply](https://go.vansh.nyc/23z) | Rolling / check site | 2026-12-17
 ✅ [OPEN] | Vertiv | AI Intern | Westerville, OH; Fort Lauderdale, FL; Huntsville, AL | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) | Rolling / check site | 2026-12-17
+✅ [OPEN] | WEG | Application Engineer Intern | Duluth, GA | [Apply](https://go.vansh.nyc/274) | Rolling / check site | 2026-12-17
+✅ [OPEN] | WEG | Application Engineer Intern | Duluth, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106) | Rolling / check site | 2026-12-17
+✅ [OPEN] | WEG | Product Management Intern | Duluth, GA | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273) | Rolling / check site | 2026-12-17
 ✅ [OPEN] | Whisker | Consumer Insights Intern | Auburn Hills, MI | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742764) | Rolling / check site | 2026-12-17
 ✅ [OPEN] | WPS Health Solutions | Data & AI Governance Analyst Intern | Madison, WI | [Apply](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) | Rolling / check site | 2026-12-17
 ✅ [OPEN] | Airbus | Data Analyst Intern - Support & Services | Grand Prairie, TX | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Rolling / check site | 2026-12-16
@@ -585,179 +653,5 @@ Status | Organization | Opportunity | Location | Application | Deadline | Date p
 ✅ [OPEN] | WSP | GIS Intern | Lakewood, CO | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26961) | Rolling / check site | 2026-12-15
 ✅ [OPEN] | WSP | Intelligent Grid Solutions Intern | Houston, TX | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043) | Rolling / check site | 2026-12-15
 ✅ [OPEN] | WSP | Safety Intern | Denver, CO | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084) | Rolling / check site | 2026-12-15
-✅ [OPEN] | 7-Eleven | Robotics Engineer Intern | Irving, TX | [Apply](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Airbus | Engineering Applications Developer Intern | Wichita, KS | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Analog Devices | Digital Design Intern | United Kingdom | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Digital-Design-Engineering-Intern_R267109) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ascend Learning | Software Engineer Intern | Leawood, KS | [Apply](https://go.vansh.nyc/1ZS) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ascend Learning | Software Engineer Intern | Leawood, KS | [Apply](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Atlas Copco Group | Data Analytics Intern | Rock Hill, SC | [Apply](https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Data-Analytics-Intern-Rock-Hill,-SC-Sout/1466037633/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Atlas Copco Group | Data Analytics Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/20t) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | Commercial Analytics Intern | Deerfield, IL | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Deerfield-Illinois/Intern---Commercial-Analytics_JR-214598-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | Commercial Analytics Intern | Deerfield, IL | [Apply](https://go.vansh.nyc/20R) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | R&D Software Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/1ZH) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | R&D Software Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--R-D-Software_JR-214588-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | Software Systems Engineer Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/20S) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Baxter International | Software Systems Engineer Intern | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Software-Systems-Engineer_JR-214592-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | BioMarin | AI Data Scientist Intern | Remote; United States | [Apply](https://go.vansh.nyc/1ZL) | Rolling / check site | 2026-12-14
-✅ [OPEN] | BioMarin | AI Data Scientist Intern | Remote in USA | [Apply](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | [Apply](https://go.vansh.nyc/20T) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bloom Energy | Procurement Data Analyst Intern | San Jose, CA | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bloomberg Industry Group | Engineering Intern, News Automation | Arlington, VA | [Apply](https://go.vansh.nyc/1Zw) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bombardier | Software Engineer Intern | Wichita, KS | [Apply](https://jobs.bombardier.com/job/Wichita-Software-Engineering-Intern-(Year-round)-KS-67209/1459029933/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bombardier | Strategy & Data Analyst Intern | Wichita, KS | [Apply](https://jobs.bombardier.com/job/Wichita-Strategy-&-Data-Analyst-Intern-Wichita,-KS-KS-67209/1460812133/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Bombardier | Strategy & Data Analyst Intern | Wichita, KS | [Apply](https://go.vansh.nyc/20E) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Backend Software Engineer Intern - Customer Acquisitions App Experience | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Backend Software Engineer Intern - Team BackToTheCRedit | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Backend Software Engineer Intern, BackToTheCRedit | Toronto, Canada | [Apply](https://go.vansh.nyc/204) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Backend Software Engineer Intern, Customer Acquisitions App Experience | Toronto, Canada | [Apply](https://go.vansh.nyc/201) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern - Team Integrated Storefront | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern - Team Pickle | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Pickle---Summer-2027_R1007269) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern - Team Sprout | Toronto, ON, Canada | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Sprout---Summer-2027_R1007268) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern, Integrated Storefront | Toronto, Canada | [Apply](https://go.vansh.nyc/202) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern, Pickle | Toronto, Canada | [Apply](https://go.vansh.nyc/203) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern, Tachyon One | Toronto, Canada | [Apply](https://go.vansh.nyc/205) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Capital One | Full Stack Software Engineer Intern, Team Sprout | Toronto, Canada | [Apply](https://go.vansh.nyc/1ZY) | Rolling / check site | 2026-12-14
-✅ [OPEN] | City of Greeley | AI Development and Testing Intern | Greeley, CO | [Apply](https://go.vansh.nyc/1ZK) | Rolling / check site | 2026-12-14
-✅ [OPEN] | City of Woodstock | GIS Co-op | Woodstock, ON, Canada | [Apply](https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | AI Engineering Co-op | Boston, MA | [Apply](https://go.vansh.nyc/20O) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | AI Engineering Co-op Intern | Boston, MA | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | GIS AI Data Engineer Co-op | Boston, MA | [Apply](https://go.vansh.nyc/20M) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | GIS Data Analyst Co-op | Boston, MA | [Apply](https://go.vansh.nyc/20N) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | IT Application Business Analyst Developer Co-op | Boston, MA | [Apply](https://go.vansh.nyc/20L) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Commonwealth of Massachusetts | IT Application Business Analyst Developer Co-op | Boston, MA | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Constellation Brands | Engineering Intern | San Antonio, TX | [Apply](https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686) | Rolling / check site | 2026-12-14
-✅ [OPEN] | CoServ | Software Engineer Intern | Corinth, TX | [Apply](https://go.vansh.nyc/20q) | Rolling / check site | 2026-12-14
-✅ [OPEN] | CoServ | Software Engineer Intern | Corinth, TX | [Apply](https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Costco | Digital Services Intern, Payment Services | Issaquah, WA | [Apply](https://go.vansh.nyc/20l) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Crocs | Applied AI Intern | Broomfield, CO | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Applied-AI-Intern-CO-80021/1458018500/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Crocs | Applied AI Intern | Broomfield, CO | [Apply](https://go.vansh.nyc/20w) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Crocs | Business Intelligence Intern | Broomfield, CO | [Apply](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | CVS Health | Data Engineer Intern | Hartford, CT; NYC; Woonsocket, RI; Wellesley, MA | [Apply](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Data-Engineer---UG-Intern-Conversion_R1055224) | Rolling / check site | 2026-12-14
-✅ [OPEN] | DMC Engineering | Test Systems Engineer Intern | Seattle, WA | [Apply](https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ericsson | Verification Intern | Austin, TX | [Apply](https://go.vansh.nyc/21e) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ewing Marion Kauffman Foundation | Data & AI Analyst Intern | Kansas City, MO | [Apply](https://go.vansh.nyc/20P) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ewing Marion Kauffman Foundation | Data & AI Analyst Intern | Kansas City, MO | [Apply](https://kauffman.wd1.myworkdayjobs.com/External/job/Headquarters/Data---AI-Analyst-Intern_R215) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Figure | Systems Integration Engineer Intern | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | GenAI & Automation Intern | NYC | [Apply](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | GenAI & Automation Intern | New York, NY | [Apply](https://go.vansh.nyc/20n) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | Technology Intern - iOS Mobile Engineering | NYC | [Apply](https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | Technology Intern - Merchandising | NYC | [Apply](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | Technology Intern, iOS Mobile Engineering | New York, NY | [Apply](https://go.vansh.nyc/20p) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Foot Locker | Technology Intern, Merchandising | New York, NY | [Apply](https://go.vansh.nyc/20o) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Frazer-Nash Consultancy | Data Science & Software Engineer Intern | Leatherhead, UK | [Apply](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Freddie Mac | Software Engineering and Data Intern | McLean, VA | [Apply](https://go.vansh.nyc/1ZF) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Freddie Mac | Software Engineering and Data Intern | McLean, VA | [Apply](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Genentech | Translational Pharmacokinetics & Pharmacodynamics Intern - Translational Pharmacokinetics & Pharmacodynamics - Development Sciences | South SF | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-131359) | Rolling / check site | 2026-12-14
-✅ [OPEN] | General Dynamics Information Technology | Cloud Services Intern | Chantilly, VA | [Apply](https://go.vansh.nyc/1ZB) | Rolling / check site | 2026-12-14
-✅ [OPEN] | General Dynamics Mission Systems | Digital Engineering Intern | Canonsburg, PA | [Apply](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Global Partners | Data Science Intern | Newton, MA | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Global Partners | Data Science Intern | Newton, MA | [Apply](https://go.vansh.nyc/20a) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Global Partners | IT Retail Level 2 Support Intern | Newton, MA | [Apply](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Innovative Defense Technologies | IT Security Engineer Intern | San Diego, CA | [Apply](https://go.vansh.nyc/21i) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Institute for Building Technology and Safety | AI Customer Contact Testing Intern | Ashburn, VA | [Apply](https://go.vansh.nyc/231) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA; Hillsboro, OR; Folsom, CA | [Apply](https://go.vansh.nyc/20J) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Intel | Firmware Development Undergraduate Engineer Intern | Santa Clara, CA; Hillsboro, OR; Folsom, CA | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Intel | Software Engineer Intern | Hillsboro, OR | [Apply](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Intel | Software Engineer Intern | Hillsboro, OR | [Apply](https://go.vansh.nyc/211) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Invenergy | Applied AI Intern - Enterprise Analytics & AI | Chicago, IL | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Invenergy | Applied AI Intern, Enterprise Analytics & AI | Chicago, IL | [Apply](https://go.vansh.nyc/1ZE) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Invenergy | Data Engineer Intern - Operations Engineering | Chicago, IL | [Apply](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Invenergy | Data Engineer Intern, Operations Engineering | Chicago, IL | [Apply](https://go.vansh.nyc/1Zy) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Investment Company Institute | Statistical Research Intern | Washington, DC | [Apply](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Johns Hopkins Applied Physics Laboratory | Quantum Computing Research Intern | Laurel, MD | [Apply](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Keyfactor | Software Development Intern - Analytics & AI | Remote in USA | [Apply](https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Keyfactor | Software Development Intern, Analytics & AI | Remote; United States | [Apply](https://go.vansh.nyc/207) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Keysight Technologies | R&D Hardware Engineering Intern | Santa Clara, CA | [Apply](https://jobs.keysight.com/jobs/61623?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | KION Group | Quality Intern | Grand Rapids, MI | [Apply](https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334) | Rolling / check site | 2026-12-14
-✅ [OPEN] | KION Group | Quality Intern | Grand Rapids, MI | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Quality-Intern_JR-0099334-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI; Phoenix, AZ | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517) | Rolling / check site | 2026-12-14
-✅ [OPEN] | KLA | Software Engineer Intern - Tooling Analytics & Automation | Ann Arbor, MI; Phoenix, AZ | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | KLA | Software Engineer Intern, Tooling Analytics & Automation | Ann Arbor, MI; Phoenix, AZ | [Apply](https://go.vansh.nyc/20Q) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Kyowa Kirin | Data & AI Intern | Marlow, UK | [Apply](https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Lockheed Martin | Classified Cyber Security Intern | Grand Prairie, TX | [Apply](https://go.vansh.nyc/208) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Mastercard | Software Engineer Intern | Vancouver, Canada | [Apply](https://go.vansh.nyc/20d) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Mastercard | Software Engineer Intern | Vancouver, BC, Canada | [Apply](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Medical Associates | IT AI Development Intern | Dubuque, IA | [Apply](https://go.vansh.nyc/1Zu) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Medpace | Data Engineer Intern | Cincinnati, OH | [Apply](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Medpace | Data Engineer Intern | Cincinnati, OH | [Apply](https://go.vansh.nyc/1ZI) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Mistral AI | Applied Scientist Intern | San Francisco, CA; Palo Alto, CA; New York, NY | [Apply](https://go.vansh.nyc/1ZT) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Motorola Solutions | Cyber Security Intern | Chicago, IL | [Apply](https://go.vansh.nyc/1ZA) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Motorola Solutions | Data Scientist Intern | Schaumburg, IL | [Apply](https://go.vansh.nyc/1Zz) | Rolling / check site | 2026-12-14
-✅ [OPEN] | NetJets | Software Engineer Intern | Columbus, OH | [Apply](https://go.vansh.nyc/1ZZ) | Rolling / check site | 2026-12-14
-✅ [OPEN] | NetJets | Software Engineer Intern | Columbus, OH | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | NetJets | Software Engineer Intern | Columbus, OH | [Apply](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Northrop Grumman | Software Engineer Intern | Linthicum Heights, MD | [Apply](https://go.vansh.nyc/1ZG) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Orennia | Analytics Intern | Calgary, AB, Canada | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Panasonic Holdings | Data Analytics Intern | Newark, NJ | [Apply](https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Panasonic Holdings | Legal Technology & AI Intern | United States | [Apply](https://go.vansh.nyc/212) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Panasonic Holdings | Legal Technology & AI Intern | New Jersey | [Apply](https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Panasonic North America | Data Analytics Internal Audit Intern | Newark, NJ | [Apply](https://go.vansh.nyc/20D) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Parsons | Computer Engineer Intern | Huntsville, AL | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Computer-Engineer-Internship--Summer-2027-_R189637) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Parsons | Computer Engineer Intern | Huntsville, AL | [Apply](https://go.vansh.nyc/20I) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Parsons | Electrical Engineering Intern | Huntsville, AL | [Apply](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Electrical-Engineering-Intern---Summer-2027_R188919) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Pfizer | Optimization Undergraduate Intern - Analytics & Recruitment Solutions - Data Analytics | United Kingdom | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Point72 | Macro Data Analyst Intern | London, UK | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Quest Analytics | Data Engineer Intern - Summer 2027 | Overland Park, KS | [Apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ralliant | Firmware Engineer Co-op | Solon, OH | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Ralliant | Firmware Engineering Co-op | Solon, OH | [Apply](https://go.vansh.nyc/200) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Rockwell Automation | Robotics Research Co-op, Physical AI | Waterloo, Canada | [Apply](https://go.vansh.nyc/1Zx) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | AI Engineer Intern | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | AI Engineer Intern - HR | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Business Intelligence Developer/Engineer Intern - Cdo | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Capital Markets Co-op - QTS - Software Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Data Analyst Intern - Personal Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Data Analyst Student Intern - Commercial Banking | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Machine Learning Software Engineer Co-op | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Machine Learning Software Engineer Co-op - Machine Learning Software Engineer | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Quantitative Technology Services Co-op - Capital Markets | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Quantitative Technology Services Co-op - Software Developer | Montreal, QC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000195042-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Technology Intern - Developer | Toronto, ON, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Wealth Management Data Analyst Intern | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Royal Bank of Canada | Wealth Management Intern - Technology/Developer | Toronto, ON, Canada; Vancouver, BC, Canada | [Apply](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-2) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Salesforce | AI Builder Intern | NYC | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Salesforce | AI Builder Intern | NYC | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Salesforce | AI Builder Intern | New York, NY | [Apply](https://go.vansh.nyc/209) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Scotiabank | Analyst Co-op, GWO | Toronto, Canada | [Apply](https://go.vansh.nyc/1ZR) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Scotiabank | Data Analytics Co-op, Wealth Management | Toronto, Canada | [Apply](https://go.vansh.nyc/1ZC) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Scotiabank | Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE) | Toronto, Canada | [Apply](https://go.vansh.nyc/1ZQ) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Sephora | AI Analyst Intern, Merchandising | San Francisco, CA | [Apply](https://go.vansh.nyc/22u) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Sephora | eCommerce Engineering Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/21k) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Skydio | Wireless Software Engineer Intern | San Mateo, CA | [Apply](https://go.vansh.nyc/1ZW) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Smartsheet | Revenue Operations Analytics Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/22w) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Snap | Software Engineer Intern - Summer 2027 | LA; NYC; Bellevue, WA; Sunnyvale, CA | [Apply](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Solace | Software Developer in Test Co-op | Ottawa, Canada | [Apply](https://go.vansh.nyc/1ZX) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Staples | Marketing Technology Software Engineer Intern | Framingham, MA | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Staples | MarTech Software Engineer Intern | Framingham, MA | [Apply](https://go.vansh.nyc/20s) | Rolling / check site | 2026-12-14
-✅ [OPEN] | STARKEY DE MÉXICO S.A. DE C.V. | Software Engineer Intern | Eden Prairie, MN | [Apply](https://go.vansh.nyc/20u) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Synopsys | AI Engineer Intern | Sunnyvale, CA | [Apply](https://synopsys.avature.net/careers/JobDetail/20050) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Synopsys | AI Engineer Intern | Sunnyvale, CA | [Apply](https://go.vansh.nyc/20v) | Rolling / check site | 2026-12-14
-✅ [OPEN] | T-Mobile | AI Engineer Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/20b) | Rolling / check site | 2026-12-14
-✅ [OPEN] | T-Mobile | AI Engineering Intern, IntentCX AI Agents Team | Bellevue, WA | [Apply](https://go.vansh.nyc/20c) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL | [Apply](https://go.vansh.nyc/1ZJ) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tampa International Forest Products | AI & Business Systems Development Intern | Tampa, FL | [Apply](https://tampainternationalforestproductsllc.applytojob.com/apply/uUDHKjXVyP/AI-Business-Systems-Development-Internship) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/292993) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tesla | Data Analyst Intern | London, UK | [Apply](https://www.tesla.com/careers/search/job/291817) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tesla | Embedded Software Engineer Intern - High Voltage Systems | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/283996) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tesla | Software Engineer Intern | London, UK | [Apply](https://www.tesla.com/careers/search/job/291816) | Rolling / check site | 2026-12-14
-✅ [OPEN] | The State Bar of California | Office of Research & Statistics Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/20r) | Rolling / check site | 2026-12-14
-✅ [OPEN] | The State Bar of California | Office of Research & Statistics Intern | SF | [Apply](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21159) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tiffany & Co. | Global Retail Client Experience Intern | NYC | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Tiffany & Co. | Retail Performance Intern - Retail Excellence - North America | NYC | [Apply](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64115) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Toll Brothers | Applied AI Engineer Intern | Fort Washington, PA | [Apply](https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Toll Brothers | Applied AI Engineering Intern | Fort Washington, PA | [Apply](https://go.vansh.nyc/20g) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Toll Brothers | Software Engineer Intern | Fort Washington, PA | [Apply](https://jobs-tollbrothers.icims.com/jobs/26870/job?mobile=true&needsRedirect=false) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Toll Brothers | Software Engineering Intern | Fort Washington, PA | [Apply](https://go.vansh.nyc/20h) | Rolling / check site | 2026-12-14
-✅ [OPEN] | University of South Florida | Cybersecurity Analyst Student Assistant Intern | Tampa, FL | [Apply](https://go.vansh.nyc/216) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Warp Sciences | Member of Technical Staff Intern, Post-Training | South San Francisco, CA | [Apply](https://go.vansh.nyc/1ZP) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Warp Sciences | Post-Training Intern | South SF | [Apply](https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9/application?embed=true) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Workday | Data Scientist Intern | Pleasanton, CA | [Apply](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Workday | Data Scientist Intern | Pleasanton, CA | [Apply](https://go.vansh.nyc/20K) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Xscape Photonics | Firmware Development Intern | Santa Clara, CA | [Apply](https://go.vansh.nyc/20m) | Rolling / check site | 2026-12-14
-✅ [OPEN] | Zurich Insurance | Senior AI Project Intern | Chicago, IL; Schaumburg, IL | [Apply](https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors) | Rolling / check site | 2026-12-14
 
 ---
