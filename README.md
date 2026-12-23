@@ -11,6 +11,8 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
+✅ [OPEN] | Illinois Tool Works | Software Development Intern | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) | Rolling / check site
+✅ [OPEN] | Kontoor Brands | Information Security Intern | Greensboro, NC | [Apply](https://go.vansh.nyc/280) | Rolling / check site
 ✅ [OPEN] | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) | Rolling / check site
 ✅ [OPEN] | Baxter International | Embedded Software Intern, R&D | Raleigh, NC | [Apply](https://go.vansh.nyc/278) | Rolling / check site
 ✅ [OPEN] | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/27g) | Rolling / check site
@@ -24,13 +26,11 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data Science Intern, Demand Planning | Greensboro, NC | [Apply](https://go.vansh.nyc/24B) | Rolling / check site
 ✅ [OPEN] | Chiesi Farmaceutici | AI Analyst Intern | Cary, NC | [Apply](https://go.vansh.nyc/23J) | Rolling / check site
-✅ [OPEN] | APEX Analytix | AI Engineer Intern | Greensboro, NC | [Apply](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://go.vansh.nyc/27j) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern | Greenville, SC | [Apply](https://go.vansh.nyc/27l) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) | Rolling / check site
-✅ [OPEN] | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
