@@ -25,12 +25,12 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Honeywell | Cybersecurity Data Engineering & AI/Analytics Intern | Charlotte, NC | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/156200) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data Science Intern - Demand Planning | Greensboro, NC | [Apply](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) | Rolling / check site
 ✅ [OPEN] | Kontoor Brands | Data Science Intern, Demand Planning | Greensboro, NC | [Apply](https://go.vansh.nyc/24B) | Rolling / check site
-✅ [OPEN] | Chiesi Farmaceutici | AI Analyst Intern | Cary, NC | [Apply](https://go.vansh.nyc/23J) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://go.vansh.nyc/27j) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern | Greenville, SC | [Apply](https://go.vansh.nyc/27l) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern - Summer 2027 | Greenville, SC | [Apply](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors) | Rolling / check site
+✅ [OPEN] | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
