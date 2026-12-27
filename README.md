@@ -23,6 +23,7 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Baxter International | Embedded Software Intern - R&D | Raleigh, NC | [Apply](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) | Rolling / check site
 ✅ [OPEN] | Baxter International | Embedded Software Intern, R&D | Raleigh, NC | [Apply](https://go.vansh.nyc/278) | Rolling / check site
 ✅ [OPEN] | Cisco | Site Reliability Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/27g) | Rolling / check site
+✅ [OPEN] | ACS Technologies | Software Engineer Intern | Florence, SC; Greenville, SC | [Apply](https://go.vansh.nyc/2b1) | Rolling / check site
 ✅ [OPEN] | Hubbell | Marketing Intern - Digital Analytics | Greenville, SC | [Apply](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Schaeffler | Pricing Co-op | Fort Mill, SC | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Southern First Bank | Development/Programming Intern | Greenville, SC | [Apply](https://go.vansh.nyc/29h) | Rolling / check site
@@ -30,7 +31,6 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://go.vansh.nyc/27j) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) | Rolling / check site
-✅ [OPEN] | Rolls-Royce Motorcars | IT Innovation & Research Intern | Greenville, SC | [Apply](https://go.vansh.nyc/27l) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
