@@ -11,7 +11,6 @@ _Showing up to 20 current opportunities. See the [full catalog](OPPORTUNITIES.md
 
 Status | Organization | Opportunity | Location | Apply | Deadline
 --- | --- | --- | --- | --- | ---
-✅ [OPEN] | Illinois Tool Works | Software Development Intern | Pennsylvania; Delaware; Washington, DC; Vermont; Connecticut; Florida; New Hampshire; South Carolina; Georgia; Virginia; Rhode Island; NYC; Maryland; Massachusetts; North Carolina; New Jersey; Louisiana | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) | Rolling / check site
 ✅ [OPEN] | BAE Systems | Technical Intern 3 | Durham, NC | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) | Rolling / check site
 ✅ [OPEN] | Ingersoll Rand | AI SAP Center of Excellence Intern | Davidson, NC | [Apply](https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Ingersoll Rand | AI SAP Intern, Center of Excellence | Davidson, NC | [Apply](https://go.vansh.nyc/2bB) | Rolling / check site
@@ -28,9 +27,10 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Schaeffler | Pricing Co-op | Fort Mill, SC | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Southern First Bank | Development/Programming Intern | Greenville, SC | [Apply](https://go.vansh.nyc/29h) | Rolling / check site
 ✅ [OPEN] | Southern First Bank | Information Technology Intern | Greenville, SC | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) | Rolling / check site
-✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://go.vansh.nyc/27j) | Rolling / check site
-✅ [OPEN] | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) | Rolling / check site
-✅ [OPEN] | Rolls-Royce Motorcars | E/E Analysis Co-op | Spartanburg, SC | [Apply](https://jobs.bmwgroup.com/job/Greer-EE-Analysis-Co-op,-Summer-2027-Sout/1463607133/?ats=successfactors) | Rolling / check site
+✅ [OPEN] | MITRE | AI Engineer Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117620) | Rolling / check site
+✅ [OPEN] | MITRE | AI Solutions Architect Intern | McLean, VA; Bedford, MA; San Diego, CA | [Apply](https://careers.mitre.org/us/en/job/R117733) | Rolling / check site
+✅ [OPEN] | MITRE | Data Science Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117632) | Rolling / check site
+✅ [OPEN] | MITRE | Data Science Intern | McLean, VA | [Apply](https://careers.mitre.org/us/en/job/R118209) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
