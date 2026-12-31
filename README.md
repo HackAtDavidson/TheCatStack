@@ -21,7 +21,6 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | MACOM | Radio Frequency Product Engineer Intern | Morrisville, NC | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech) | Rolling / check site
 ✅ [OPEN] | Teleflex | Software Engineer Intern | Morrisville, NC | [Apply](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | IBM | Product Manager Co-op | Austin, TX; San Jose, CA; Durham, NC; Lowell, MA | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508) | Rolling / check site
-✅ [OPEN] | Kontoor Brands | Information Security Intern | Greensboro, NC | [Apply](https://go.vansh.nyc/280) | Rolling / check site
 ✅ [OPEN] | ACS Technologies | Software Engineer Intern | Florence, SC; Greenville, SC | [Apply](https://go.vansh.nyc/2b1) | Rolling / check site
 ✅ [OPEN] | Hubbell | Marketing Intern - Digital Analytics | Greenville, SC | [Apply](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Schaeffler | Pricing Co-op | Fort Mill, SC | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Rolling / check site
@@ -31,6 +30,7 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | MITRE | AI Solutions Architect Intern | McLean, VA; Bedford, MA; San Diego, CA | [Apply](https://careers.mitre.org/us/en/job/R117733) | Rolling / check site
 ✅ [OPEN] | MITRE | Data Science Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117632) | Rolling / check site
 ✅ [OPEN] | MITRE | Data Science Intern | McLean, VA | [Apply](https://careers.mitre.org/us/en/job/R118209) | Rolling / check site
+✅ [OPEN] | MITRE | Generative and Agentic AI Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117796) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
