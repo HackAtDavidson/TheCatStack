@@ -1,5 +1,430 @@
 [
   {
+    "id": "f947733cdf2b850441809444",
+    "title": "AI & Automation Engineering Intern, Software Engineering",
+    "organization": "Adidas",
+    "category": "Internship",
+    "location": "Portland, OR",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2e3",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "f713014a6dcacd2f69734dae",
+    "title": "Computer Vision Intern - Computer Vision/AI",
+    "organization": "Overwatch Imaging",
+    "category": "Internship",
+    "location": "Hood River, OR",
+    "deadline": "",
+    "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "e80ef49d444af218fd435e5c",
+    "title": "Design Technologist Intern",
+    "organization": "Stuller",
+    "category": "Internship",
+    "location": "Lafayette, LA",
+    "deadline": "",
+    "url": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "dec61e3efb028e3854e409ae",
+    "title": "Merchandising Co-op, Advanced Analytics",
+    "organization": "Dollar Tree",
+    "category": "Internship",
+    "location": "Chesapeake, VA",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2e4",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "d971d257c71617b705db9ae1",
+    "title": "Product Marketing Co-op Intern - Laser Business",
+    "organization": "Hypertherm Associates",
+    "category": "Internship",
+    "location": "Lebanon, NH; Hanover, NH",
+    "deadline": "",
+    "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, MBA; Sponsorship: Not confirmed; Terms: Summer 2027, Fall 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "d26284c851cd450619df8392",
+    "title": "Research Intern - Azure Research, Systems",
+    "organization": "Microsoft",
+    "category": "Internship",
+    "location": "United States",
+    "deadline": "",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "d0354206791b3238d1bac3c6",
+    "title": "Data Scientist Intern",
+    "organization": "Empower",
+    "category": "Internship",
+    "location": "Greenwood Village, CO",
+    "deadline": "",
+    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "cedf7c01c0b0c15c153dbf53",
+    "title": "Merchandising Intern Co-op - Advanced Analytics",
+    "organization": "Dollar Tree",
+    "category": "Internship",
+    "location": "Chesapeake, VA",
+    "deadline": "",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "cc0d1206884aab173fcab28c",
+    "title": "AI & Automation Engineering Intern - Software Engineering",
+    "organization": "Adidas",
+    "category": "Internship",
+    "location": "Portland, OR",
+    "deadline": "",
+    "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "afe5f5d97e23722811084fb2",
+    "title": "Additive Manufacturing Materials Data Intern",
+    "organization": "ASTM International",
+    "category": "Internship",
+    "location": "West Conshohocken, PA; United States",
+    "deadline": "",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "8dca5f27d5c49212b89ab036",
+    "title": "Software Engineering Intern",
+    "organization": "Pollen",
+    "category": "Internship",
+    "location": "New York, NY",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2e8",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "7bcceea81b2c39d20f903ae7",
+    "title": "GIS Intern - GIS, Utilities",
+    "organization": "Pasco County",
+    "category": "Internship",
+    "location": "Land O' Lakes, FL",
+    "deadline": "",
+    "url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "78e6d78dccfa4582adb138c4",
+    "title": "Computer Vision Intern, Computer Vision/AI",
+    "organization": "Overwatch Imaging",
+    "category": "Internship",
+    "location": "Hood River, OR",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2dW",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "71e826f25fed08c84775d717",
+    "title": "Computational Pathology and AI Intern",
+    "organization": "Mayo Clinic",
+    "category": "Internship",
+    "location": "Rochester, MN",
+    "deadline": "",
+    "url": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "70e57e2cf34f229a43785ebb",
+    "title": "Additive Manufacturing Data Analyst Intern",
+    "organization": "ASTM International",
+    "category": "Internship",
+    "location": "West Conshohocken, PA; United States",
+    "deadline": "",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "6d7d72e2c2ed224d49b80b2e",
+    "title": "Data Science Intern",
+    "organization": "Great West Casualty Company",
+    "category": "Internship",
+    "location": "South Sioux City, NE; Sioux City, IA",
+    "deadline": "",
+    "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "6cdc6393a2a8e1b5c2a1e800",
+    "title": "Technical Program Management Intern",
+    "organization": "NVIDIA",
+    "category": "Internship",
+    "location": "Santa Clara, CA",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2e5",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "6a77a182d74abad66239ce2b",
+    "title": "Software Development Intern",
+    "organization": "ICCU",
+    "category": "Internship",
+    "location": "Meridian, ID",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2dU",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "68cf89cc695dd1578a57112d",
+    "title": "Supply Chain Intern - Engineering & Analytics",
+    "organization": "Dollar Tree",
+    "category": "Internship",
+    "location": "Chesapeake, VA",
+    "deadline": "",
+    "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "610ae6ad85d41333749dfe1b",
+    "title": "Platforms Intern",
+    "organization": "RosaicLabs",
+    "category": "Internship",
+    "location": "Santa Clara, CA",
+    "deadline": "",
+    "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c/apply",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "4a6c292fda64943da29a2f5f",
+    "title": "Systems Test Engineer Co-op",
+    "organization": "Boston Dynamics",
+    "category": "Internship",
+    "location": "Waltham, MA",
+    "deadline": "",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "3e923f4613ef58991bd8e58b",
+    "title": "Software Development Intern",
+    "organization": "ICCU",
+    "category": "Internship",
+    "location": "Chubbuck, ID",
+    "deadline": "",
+    "url": "https://go.vansh.nyc/2dV",
+    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
+    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Vansh & Ouckah Summer 2027 internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "39d56453518f70fddb274123",
+    "title": "Publishing Analyst Intern",
+    "organization": "ASTM International",
+    "category": "Internship",
+    "location": "West Conshohocken, PA; United States",
+    "deadline": "",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "24c7c64bdfda45b80fc1a0fe",
+    "title": "Cloud Hardware Development Engineer Intern",
+    "organization": "Amazon",
+    "category": "Internship",
+    "location": "Seattle, WA; Cupertino, CA; Denver, CO",
+    "deadline": "",
+    "url": "https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2026-12-31",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
+    "id": "2164592e957f75ed42009c77",
+    "title": "Software Engineer Technical Intern",
+    "organization": "The Church of Jesus Christ of Latter-day Saints",
+    "category": "Internship",
+    "location": "Riverton, UT; Lehi, UT",
+    "deadline": "",
+    "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027, Fall 2027; Verify degree, work authorization, and location on application page",
+    "published_date": "2027-01-01",
+    "first_seen": "2027-01-01",
+    "active_sources": [
+      "Simplify and Pitt CSC internships"
+    ],
+    "last_seen": "2027-01-01"
+  },
+  {
     "id": "fc8dccb2033413351381a22e",
     "title": "Enterprise Data & Analytics Intern, Information Systems",
     "organization": "Tucson Electric Power",
@@ -14,7 +439,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f7e2bfd465e5b3755eea2017",
@@ -31,7 +456,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ee08a2e4fcf6b6d0977369ce",
@@ -48,7 +473,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ec2d212c1fc8b118a412d21e",
@@ -65,7 +490,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ebb0837ab7dc54eb0367a65c",
@@ -82,7 +507,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e78bedc53713f00eed3d673e",
@@ -99,7 +524,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e5aa9d50af1898aeeb6c367f",
@@ -116,7 +541,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e442d5785b2ef170fa041a41",
@@ -133,7 +558,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e2b1ee395c106de2caba82ff",
@@ -150,7 +575,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "db7d44058f3ba4633e57991e",
@@ -167,7 +592,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "da9ad442f0681d09fb2ac704",
@@ -184,7 +609,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d6e281f508e72dcdb9ff8cf2",
@@ -201,7 +626,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cb88d1de4c3bfaa9f8aced54",
@@ -218,7 +643,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ba9c44df5a093126e671d078",
@@ -235,7 +660,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b980cd1dda8bad2715eb546d",
@@ -252,7 +677,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b5fd66133c035e6b8c63f9af",
@@ -269,7 +694,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b033e66dfee2368e12d1755e",
@@ -286,7 +711,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ac19a0e2443ab39da003dcc0",
@@ -303,7 +728,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a8642ed49d5bb2c91e90cfab",
@@ -320,7 +745,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a0edc185594e6c3de499e2b9",
@@ -337,7 +762,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "94816d66fbb63faa413273a3",
@@ -354,7 +779,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8f3117c037f6e61950e727f8",
@@ -371,7 +796,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8a539773523aa5c17060e890",
@@ -388,7 +813,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "82fa17f5145234686684352d",
@@ -405,7 +830,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7faa0a2c86be9d6cc976c20a",
@@ -422,7 +847,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7771944d49832569d1f7ad3c",
@@ -439,7 +864,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "774aa7e9bea44c169bd77b4a",
@@ -456,7 +881,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "75cf49caeb51c3fe6d0589d2",
@@ -473,7 +898,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6fc31df61ca4903c35b3f4d4",
@@ -490,7 +915,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "69f78bee43d7f425699041ec",
@@ -507,7 +932,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "63581e0fc65fe6f774f98777",
@@ -524,7 +949,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5f18fdcd6683a88ed2119a0c",
@@ -541,7 +966,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5df2c4e39465ab5f3cebf872",
@@ -558,7 +983,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4d038d8c7ec48984228d6df0",
@@ -575,7 +1000,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "46c8552b703b37bc5c0e08f2",
@@ -592,7 +1017,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "23f142c067a6e6fdf5eca556",
@@ -609,7 +1034,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1e470feda86d00363699c095",
@@ -626,7 +1051,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0efe4a09c8c78020ab391e20",
@@ -643,7 +1068,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0e6fca2254fc200bf6889aa0",
@@ -660,7 +1085,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0d7baceffa0aab90cc6c605d",
@@ -677,7 +1102,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0288838c82ad088b0d132227",
@@ -694,7 +1119,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "00e21dbc368ac590b0a68c5d",
@@ -711,7 +1136,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fb36eb5cac3224abaf105c49",
@@ -728,7 +1153,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fa14e46c188288988d753b89",
@@ -745,7 +1170,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f5270b1a22eb8c7e93155e12",
@@ -762,7 +1187,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f348f25379c0c8870e1e4abd",
@@ -779,7 +1204,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f2717d9ed7412c9061f59732",
@@ -796,7 +1221,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f04fe94910fccd7624bbdd01",
@@ -813,7 +1238,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ebf21772e50563e2c70f51cc",
@@ -830,7 +1255,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e5a65b4dcf17c8bc1514b9bb",
@@ -847,7 +1272,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e23ce23f6863eb48634523e7",
@@ -864,7 +1289,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d98a9346d64cac313a3de6c7",
@@ -881,7 +1306,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d1d691ca5040be056c551549",
@@ -898,7 +1323,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cc10e35480cc79c376faf059",
@@ -915,7 +1340,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c871dc6496297f7551a114f6",
@@ -932,7 +1357,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c5fe26b5caba175e62a2e905",
@@ -949,7 +1374,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c5794d00b6bc49d680d7c8bc",
@@ -966,7 +1391,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c4d9b81cb77bc8c4332db4b8",
@@ -983,7 +1408,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c292992eceb1de8e07682862",
@@ -1000,7 +1425,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c273b89acae3798887aaa139",
@@ -1017,7 +1442,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c18099cac48a35ef5376e474",
@@ -1034,7 +1459,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c11e263e940497868ad4ea06",
@@ -1051,7 +1476,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bdffaecf6aeb7ceed6bc8aca",
@@ -1068,7 +1493,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bb909ab16bf26d2cb0fa698e",
@@ -1085,7 +1510,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b80988b7fb5d4bd2a9ef2b02",
@@ -1102,7 +1527,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b537e441e7e3a8a921f3c286",
@@ -1116,9 +1541,7 @@
     "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-30",
     "first_seen": "2026-12-30",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -1136,7 +1559,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a6903570039d264628d1dd8c",
@@ -1153,7 +1576,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a24a69d1d8914639758f546e",
@@ -1170,7 +1593,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a076b7d19561aaae18a9151f",
@@ -1187,7 +1610,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9bfe00bb9be7def33da4cdc0",
@@ -1204,7 +1627,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9b66c20c3f0fb89d82963c05",
@@ -1221,7 +1644,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "99223f4feacafa0487a90890",
@@ -1238,7 +1661,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "97fee21f59c926ce1c0102ac",
@@ -1255,7 +1678,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "93eb15c6bc27848d52832485",
@@ -1272,7 +1695,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "937872a3637826837be4f511",
@@ -1289,7 +1712,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "91434fcd1b40d1cfb4c53b91",
@@ -1306,7 +1729,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "90f3213f960aecb4d284313d",
@@ -1323,7 +1746,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8d9f3ced43c099916669f899",
@@ -1340,7 +1763,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8a50ee0be8ec763780381f44",
@@ -1357,7 +1780,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "87019d2a3efbc3b5bb15e4f9",
@@ -1374,7 +1797,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8256a6e2d1df78e8f47921a9",
@@ -1391,7 +1814,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "81df4b02cf863f10f60acfa9",
@@ -1408,7 +1831,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "80477504f77f7b234075752f",
@@ -1425,7 +1848,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7ea952dc833b4da37496958e",
@@ -1442,7 +1865,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7d68461549f45e47c3ad8e72",
@@ -1459,7 +1882,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "79dc529094444499ec7648bc",
@@ -1476,7 +1899,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "75d995dcafaa1643cb293e0c",
@@ -1493,7 +1916,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "71f30979309e449f51ede2d0",
@@ -1510,7 +1933,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6c27d7f543916b09c9eaac17",
@@ -1527,7 +1950,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6b05e3f173c84451fcf03a3a",
@@ -1544,7 +1967,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6a21dc1fc8893a8660bdc2a4",
@@ -1561,7 +1984,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6934319d7468fef82fef1636",
@@ -1578,7 +2001,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "66b302fd01ab579e32e541f2",
@@ -1595,7 +2018,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "66aa6f0508bd09736efeb8ed",
@@ -1612,7 +2035,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "63c9d7f565a6fbcdde83186e",
@@ -1629,7 +2052,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5fca83bb97bf890a5c5815a6",
@@ -1646,7 +2069,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5e7e101d4043cff13f262fed",
@@ -1663,7 +2086,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5c7e4a770f4dd047662bd497",
@@ -1680,7 +2103,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "58773da63f2fd52a4dd260e7",
@@ -1697,7 +2120,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "53ef19a4aefd7a732060e334",
@@ -1714,7 +2137,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "51c969e84ba2eaef75ed468a",
@@ -1731,7 +2154,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4ece96b7b40533083ed89d1d",
@@ -1748,7 +2171,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4ea8bcc2395793c6cad56ead",
@@ -1765,7 +2188,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4af3c68565a6208918d7cc0e",
@@ -1782,7 +2205,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4a29de2bc454538ac1c0145c",
@@ -1799,7 +2222,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "481d3d6b748e30b03a4bee66",
@@ -1816,7 +2239,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "47c58b281478542f1ff3a305",
@@ -1833,7 +2256,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "429b09f3235e6c21f5bbb460",
@@ -1850,7 +2273,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "41cc522249d289b0b601e7c9",
@@ -1867,7 +2290,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3f3cdc9a52a65565ed131d54",
@@ -1884,7 +2307,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3b5af7636d6c72135edd9370",
@@ -1901,7 +2324,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "388a882998b813bd10f61fba",
@@ -1918,7 +2341,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3615182c16313d1b907f8643",
@@ -1935,7 +2358,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "346d5efc108ae3b0544afcbc",
@@ -1952,7 +2375,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "316f53d7c8feb89ab32fc36a",
@@ -1969,7 +2392,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3007f4cf9a62c9a929d9ec75",
@@ -1986,7 +2409,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2e3c7b89d80c3820331d6eac",
@@ -2003,7 +2426,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2b1d910ce540f8640a233a93",
@@ -2020,7 +2443,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2b15fd739da8fba5f23ce6c1",
@@ -2037,7 +2460,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2240a9e62e1a8c9737b53490",
@@ -2054,7 +2477,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "13283727503213d0ad7928c6",
@@ -2071,7 +2494,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0a30d7e51d8489beb798ece2",
@@ -2088,7 +2511,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "090b525343da117cca6315a2",
@@ -2105,7 +2528,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "088e4cb4f4f9d901df265818",
@@ -2122,7 +2545,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0840662659da0d482ff88a4f",
@@ -2139,7 +2562,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "068969dd503eb0d4008e62a9",
@@ -2156,7 +2579,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0660dedce9778ca57af3deba",
@@ -2173,7 +2596,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ff3401eefd6d31f6725e4753",
@@ -2190,7 +2613,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fa9f1881a405a2f5e4cf7860",
@@ -2207,7 +2630,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f84ae777b1838dcf726c81e3",
@@ -2224,7 +2647,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f62ecbd84483667921af5677",
@@ -2241,7 +2664,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f3038712f524a27c9c670de9",
@@ -2258,7 +2681,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f2002088d1eee48bf6fded87",
@@ -2275,7 +2698,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "eee7131a28e2be607bb68591",
@@ -2292,7 +2715,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e98bc0aaf5322ac00752250e",
@@ -2309,7 +2732,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e8643995a4da443e5923a3f8",
@@ -2326,7 +2749,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dc8f70a6f6564a3224d24a3d",
@@ -2343,7 +2766,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "da44c5e0a45842cf6458c3d2",
@@ -2360,7 +2783,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d79f0c8ea885dd0553a93eac",
@@ -2377,7 +2800,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d5a9bcfa6a455718f4581c99",
@@ -2394,7 +2817,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d4c29c2435a382a2d93042c6",
@@ -2411,7 +2834,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d3c93b509c4e774b44f32ef7",
@@ -2428,7 +2851,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cca2a51ec837d236fead1ff4",
@@ -2445,7 +2868,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c860857e1a333fee8d8fcee3",
@@ -2462,7 +2885,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bd01fd021564358b050e8eba",
@@ -2479,7 +2902,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b5e727dfc036918cb573fd88",
@@ -2496,7 +2919,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b343266b1d66fedff40e5cda",
@@ -2513,7 +2936,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "afee31ed6cd7ffd1e2c51714",
@@ -2530,7 +2953,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aed92946e819e2180ac31bae",
@@ -2547,7 +2970,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "acff0e79f216d2810efac336",
@@ -2564,7 +2987,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a748d43bd84516c2a4ba324b",
@@ -2581,7 +3004,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a68c587b4f83519cfd7163da",
@@ -2598,7 +3021,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9f4bba41f37d18d45f2e5182",
@@ -2615,7 +3038,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9bf53a73c56bfc0875cf381c",
@@ -2632,7 +3055,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "99d8aec41f573eab4852a7bc",
@@ -2649,7 +3072,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8fc7c6735b4f3bbb83703cb2",
@@ -2666,7 +3089,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "851786f040ca88430dbb3a01",
@@ -2683,7 +3106,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8304c4d855800d4ee73e749c",
@@ -2700,7 +3123,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7ee3efd196a49ef8fee25c62",
@@ -2717,7 +3140,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7c7cca4decbebd4fb70341d0",
@@ -2734,7 +3157,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "78c8caf9e237dfb74f7f9c39",
@@ -2751,7 +3174,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7860d7f02458dc47df88ec43",
@@ -2768,7 +3191,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "739764f21c0205c25f588e44",
@@ -2785,7 +3208,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "72fb464fefad12e9b9583306",
@@ -2802,7 +3225,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "703ceb6f20dc265512caa596",
@@ -2819,7 +3242,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6c1b2ce18fc0ace108d949b2",
@@ -2836,7 +3259,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "644ff27e36848b07d4e86a12",
@@ -2853,7 +3276,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6391a22094dec031420026df",
@@ -2870,7 +3293,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "626c4b78b78f6dd00925c60b",
@@ -2887,7 +3310,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "580118556f197dd37c815c9d",
@@ -2904,7 +3327,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "57569a191bdd735ea23eb1b5",
@@ -2921,7 +3344,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "55b465c8e7f4555ff23ead03",
@@ -2938,7 +3361,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5442ba5a4d82e0c18647b1fd",
@@ -2955,7 +3378,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "52b814a3c7e6947e8c380c56",
@@ -2972,7 +3395,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5149e15bf16d41c483c235f9",
@@ -2989,7 +3412,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "474b3fdb80d647752ed9e582",
@@ -3006,7 +3429,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "44b1a358a7a0d65ca151ea1a",
@@ -3023,7 +3446,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3e615c284473144df8f49de9",
@@ -3040,7 +3463,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3e4f4a02d386dbe4ab1122d0",
@@ -3057,7 +3480,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "364410c03b875ba58c01107d",
@@ -3074,7 +3497,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "33ae05b70ee92c58c9a6ca27",
@@ -3091,7 +3514,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "33adbbb67ea4dac14cc56b56",
@@ -3108,7 +3531,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "31b0bf63a4277b1a55b7c045",
@@ -3125,7 +3548,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2ef1b5f60dfc427a0644ba10",
@@ -3142,7 +3565,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2edf2ca1ae304ebfbf1dc1ee",
@@ -3159,7 +3582,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2891d6a033ee8dfece1f2d58",
@@ -3176,7 +3599,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "21973e7d8e43bb79c5406e8a",
@@ -3193,7 +3616,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "143117b396592e114f9be5cc",
@@ -3210,7 +3633,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "141a91770c1326102809138e",
@@ -3227,7 +3650,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0fe4b3817be7f808c0976c81",
@@ -3244,7 +3667,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0c1ef2a3f5fadc568791ccd7",
@@ -3261,7 +3684,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "083a375e261733a10197580e",
@@ -3278,7 +3701,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "076aafb5ea624da75be06571",
@@ -3295,7 +3718,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "02ad3ae663e5fb34c8f60ed3",
@@ -3312,7 +3735,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fd11a9e57b794cb13d7a63e3",
@@ -3329,7 +3752,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fa82736558810e8eb4a45ce5",
@@ -3346,7 +3769,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f611a2ffb4b3abd88277ff44",
@@ -3363,7 +3786,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f4b4ad380ead8c56e5ca2290",
@@ -3380,7 +3803,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f0c44ab7c8194eca95842dd2",
@@ -3397,7 +3820,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "eba9962e67f14b1f30cd4a78",
@@ -3414,7 +3837,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e9ecaa9075a251bf49e474a5",
@@ -3431,7 +3854,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e562bb04a4877acfc75bc504",
@@ -3448,7 +3871,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e4c3a1dc5a527b018c802630",
@@ -3465,7 +3888,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e3ee79749efc82d836376b09",
@@ -3482,7 +3905,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e3deb395298e5170ed515e93",
@@ -3499,7 +3922,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e38f8b3c50b3ea26628668fb",
@@ -3516,7 +3939,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e05509d709b1a53bb4b80594",
@@ -3533,7 +3956,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "df36f2d4dc9b1c75aa259aee",
@@ -3550,7 +3973,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dd072aed53e2dbf1a13f89df",
@@ -3567,7 +3990,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "db851ec77e3eb20d9937abdd",
@@ -3584,7 +4007,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d8d35bdddbaf76a3f23f16f0",
@@ -3601,7 +4024,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d6e5f0b2b8622d2576c1b1ff",
@@ -3618,7 +4041,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d615787c54afa96a43ab253e",
@@ -3635,7 +4058,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d113e70aa5388da07d77467b",
@@ -3667,7 +4090,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cbf7a41d492d9771f2aded2a",
@@ -3684,7 +4107,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cbea63ed7d79f422486311f6",
@@ -3701,7 +4124,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cab8234ed1e0fd5da3b141ad",
@@ -3718,7 +4141,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c986e3c3ec7f2aac2a6e907b",
@@ -3735,7 +4158,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c5537a7d5cf5e529c00377f0",
@@ -3752,7 +4175,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c19c0970b63cd2486a32da78",
@@ -3769,7 +4192,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bf9891bd178c510b2997cec7",
@@ -3786,7 +4209,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bf4048a11bb5705ad70c68d8",
@@ -3803,7 +4226,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bce6fff83d0a2ee206d487f1",
@@ -3820,7 +4243,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b9d180a896f88fe1bc27ef2e",
@@ -3837,7 +4260,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b850355588f81a4f523af515",
@@ -3854,7 +4277,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b7c6a6599d9ff1f8d8e00a11",
@@ -3871,7 +4294,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b2d1a885d7806fbb363cace4",
@@ -3888,7 +4311,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aa81c4a945f46b66322189a1",
@@ -3905,7 +4328,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a80742d3917c000f45b045d6",
@@ -3922,7 +4345,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a73b02af02ba52c7018e265b",
@@ -3939,7 +4362,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a46cde9c907ac2c46726f938",
@@ -3956,7 +4379,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9d82a025f36c2b3512df5095",
@@ -3973,7 +4396,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9c7e5a9c933c5d714447d472",
@@ -3990,7 +4413,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9b1b926bdbf513576e1ad9e7",
@@ -4007,7 +4430,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "95706f578dc08bf0a1ba786f",
@@ -4024,7 +4447,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9531ba6c9dbf6956e998eddf",
@@ -4041,7 +4464,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "928cae01e40be96f10589525",
@@ -4058,7 +4481,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "91fe367f241598e08ed9ec34",
@@ -4075,7 +4498,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "91d42863356578347598bd8f",
@@ -4092,7 +4515,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "90c5ee59be40b7aa8792b93d",
@@ -4109,7 +4532,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "87ed63d5ae3989208f77ee07",
@@ -4126,7 +4549,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "871361fee0c77e0cf71c4032",
@@ -4143,7 +4566,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "869f273017452615482fc70e",
@@ -4160,7 +4583,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "84101bafb7240cf4041c12c3",
@@ -4177,7 +4600,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8266da220b8a478cb6e333cc",
@@ -4194,7 +4617,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8244986abf2bb47b88d644d6",
@@ -4211,7 +4634,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "81bb3b4ec35b8c4c6d3bfa58",
@@ -4228,7 +4651,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8193d4efda59ab7825041c21",
@@ -4257,9 +4680,7 @@
     "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-28",
     "first_seen": "2026-12-28",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -4277,7 +4698,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7cd6f05745a157e7b8b8eb13",
@@ -4294,7 +4715,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "77dcc9d51499545a7434bc3f",
@@ -4311,7 +4732,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "75c239a69d499832dcf3d9b2",
@@ -4328,7 +4749,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "71a416131a94fb4b74e753b4",
@@ -4345,7 +4766,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7094ca40ffb48444a4a29a2b",
@@ -4362,7 +4783,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6e4a0680e926644d4acdb61d",
@@ -4379,7 +4800,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6954354db6f119d774dc1062",
@@ -4396,7 +4817,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6769d9ec8513eabf1df0dc5e",
@@ -4413,7 +4834,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "65d494c37db2886fec442ce6",
@@ -4430,7 +4851,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "628876d6744ab08db8fe9b10",
@@ -4447,7 +4868,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "62865495616491dac2890b26",
@@ -4464,7 +4885,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "627810872be3333c3d18952a",
@@ -4481,7 +4902,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5e9a25342a2e4b2086773729",
@@ -4498,7 +4919,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5b9436f95907c8c4d3faf6f3",
@@ -4515,7 +4936,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5888e5ff8b3e9b317452b19a",
@@ -4532,7 +4953,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "56b321cec3495fc864995c8b",
@@ -4549,7 +4970,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "51ed3faf2cfb962373ea189f",
@@ -4566,7 +4987,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4c1dcc6bbdbf3ec39607bf83",
@@ -4583,7 +5004,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4bf1d679b2083e1e23c22717",
@@ -4600,7 +5021,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4b8411c9db6d52c70e2e29b4",
@@ -4617,7 +5038,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "48cdc6284fde430388855c3d",
@@ -4634,7 +5055,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "478f85a3bbd500fc0e619a84",
@@ -4651,7 +5072,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4379fbd2a2d2e077bcdd053e",
@@ -4668,7 +5089,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3f72e51fd09cfeff70b83809",
@@ -4685,7 +5106,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3e704a3c506e204940873341",
@@ -4702,7 +5123,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "39ace9ecdfad8b517612c4c1",
@@ -4719,7 +5140,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "389806ac18159c90ab21b32c",
@@ -4736,7 +5157,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "37161ee557c5f74c59af2f76",
@@ -4753,7 +5174,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "342f018cede0c73b72e578d2",
@@ -4770,7 +5191,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "321bfaa3149a74057705a204",
@@ -4787,7 +5208,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "300b2e98b383ab66b68f9d58",
@@ -4804,7 +5225,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2f818acb9025412f0ce9d671",
@@ -4821,7 +5242,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2f093211bcaf76f61c41538d",
@@ -4838,7 +5259,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2efa53f0d61bf67a286c23de",
@@ -4855,7 +5276,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2e3268bfa577165a120170fd",
@@ -4887,7 +5308,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "250414d039ea2e19b8c4b9ab",
@@ -4904,7 +5325,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2323f18f8a892b4fe2b5a713",
@@ -4921,7 +5342,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1e98813a795a1e94d772115a",
@@ -4938,24 +5359,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "1a02c8450040dccb3a214e68",
-    "title": "Data Science Intern",
-    "organization": "Beli",
-    "category": "Internship",
-    "location": "NYC",
-    "deadline": "",
-    "url": "https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-28",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "19c4512d3f3d3909dba981ff",
@@ -4972,7 +5376,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "179c1629361d73e6406580a7",
@@ -4986,9 +5390,7 @@
     "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-28",
     "first_seen": "2026-12-28",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -5006,7 +5408,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "105f84109af84e37ebaf1108",
@@ -5023,7 +5425,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0f4a7766ba8fe23263ad99fa",
@@ -5040,7 +5442,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0e8a2a4cc59c6540cb066717",
@@ -5057,7 +5459,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "08b15decd1cf2e0482bb3a1a",
@@ -5074,7 +5476,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "069e64047bca32c4a0568cc5",
@@ -5091,7 +5493,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "037600f68b578ab0f838f5c9",
@@ -5108,7 +5510,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "023894c04a81ff4467d67909",
@@ -5125,7 +5527,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "00c156f8a18da115d899d9b4",
@@ -5142,7 +5544,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fe82de750960471b70727b08",
@@ -5159,7 +5561,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fdbbfbde0ee039ff5a5c3a74",
@@ -5176,7 +5578,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e7f64712f82093e4e5b5894c",
@@ -5193,7 +5595,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dd15319b8dcf9206ea13ced1",
@@ -5210,7 +5612,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d69c3d28e3bd8de8ceee41a6",
@@ -5227,7 +5629,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b87fc798597dfd90ca9269ef",
@@ -5244,7 +5646,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b8435bb40d4aa83889200678",
@@ -5261,7 +5663,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ae1457bd895f4835167f45c9",
@@ -5278,7 +5680,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "abef62fa5a2769435783646b",
@@ -5295,7 +5697,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8c6253d9a2d855a9545eaeef",
@@ -5312,7 +5714,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8b408d79b8b9d29945aab89f",
@@ -5329,7 +5731,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8a43540ca2798c13eed30b85",
@@ -5346,7 +5748,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8704fa37d5ae8080b125843f",
@@ -5363,7 +5765,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "74e8884daad3f3c6fda843bb",
@@ -5380,7 +5782,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "73d1426770b43a84041258f4",
@@ -5397,7 +5799,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7349a7054573576a76352454",
@@ -5414,7 +5816,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7155d456fbb11069947712d0",
@@ -5431,7 +5833,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7099b64015a04b3b0c7b6f4b",
@@ -5448,7 +5850,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "58eab8c8886da72cc5f77b04",
@@ -5465,7 +5867,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "52d123d0eb07ff3ebdd1042c",
@@ -5482,7 +5884,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4e8e4f14eb2bb679644189c3",
@@ -5499,7 +5901,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4d7f9b91da2cff51e48ac55f",
@@ -5516,7 +5918,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4aba18bf731d59b79b29ee10",
@@ -5533,7 +5935,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3cd2daee94ed860a803b55d2",
@@ -5550,7 +5952,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3bcbe7b9cdb29a9828fe58f5",
@@ -5567,7 +5969,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3176e990e50d66106f4e7b8f",
@@ -5584,7 +5986,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2fd041d1e8f9f00657bb2321",
@@ -5601,7 +6003,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2d9cfbd8c4b91deb4b7d02f9",
@@ -5618,7 +6020,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1c6337ef6000e605c1fca9e6",
@@ -5635,7 +6037,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "14b95ebbff58b8b641df4bd5",
@@ -5652,7 +6054,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1002394524e05e84b2f12d48",
@@ -5669,7 +6071,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "084edad9d8619e2a6e8eec38",
@@ -5686,7 +6088,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "05f8b31dda98263b119d4437",
@@ -5703,7 +6105,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fea5db9782023786d629ba29",
@@ -5720,7 +6122,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fea4196651060978af8e69de",
@@ -5737,7 +6139,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fe3535360389568cfde76dfd",
@@ -5754,7 +6156,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fdc485285fb29ced880331c8",
@@ -5786,7 +6188,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fb8c09d9791c47aabf41a327",
@@ -5803,7 +6205,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "fb862425e58184f5b737b9e5",
@@ -5820,7 +6222,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f8293c314135ec68958aa1c4",
@@ -5852,7 +6254,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f62dc21464ce671cf93d677c",
@@ -5869,7 +6271,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f4ffe28edf1f2a99555759ac",
@@ -5886,7 +6288,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f48e47dc0637303cbd8e9f45",
@@ -5903,7 +6305,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f31737c1c55ad60664107f6b",
@@ -5920,7 +6322,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f27a47cbce7c50d38d017dce",
@@ -5937,7 +6339,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "eef0f15f9a254fc11f2df4fc",
@@ -5954,7 +6356,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ee96a816962b09831578f6a3",
@@ -5971,7 +6373,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ea794140015ac5e2d023e703",
@@ -5988,7 +6390,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e7376b3d81c9f6f30a48ffe1",
@@ -6005,7 +6407,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e69a7f52110271937c502fdc",
@@ -6019,9 +6421,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Winter 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -6039,7 +6439,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e13600b66d949e347a99a090",
@@ -6071,7 +6471,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "de2aead4f587fcf9088585e0",
@@ -6088,7 +6488,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dd4014bb6e3f68d5412d8c4f",
@@ -6105,7 +6505,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dc3bbdea5d228ae96d97a815",
@@ -6122,7 +6522,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dc3896ecfd7a49f6bab19959",
@@ -6139,7 +6539,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dc01d4a89eec18a8c4c523ee",
@@ -6156,7 +6556,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "da02b9c0f265a0d949af6fb5",
@@ -6173,7 +6573,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d9e6ee1a8cf873aacedb3689",
@@ -6187,9 +6587,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -6222,7 +6620,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d5ead08ffee347bed0f21156",
@@ -6236,9 +6634,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -6256,7 +6652,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d5002303c37fab0640a9662b",
@@ -6273,7 +6669,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d3fc8f755c3b1e8f97fc11b5",
@@ -6290,7 +6686,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d37c24a656a02f08d2600b8e",
@@ -6322,7 +6718,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d2bdbc1600b082bfd28031ce",
@@ -6336,9 +6732,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -6356,7 +6750,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d11aaf0c65da0896ed982ce0",
@@ -6373,7 +6767,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d1073f78052b9bde372aed66",
@@ -6390,7 +6784,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cffb227bb49c552caf428924",
@@ -6422,7 +6816,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cf68e787677ee2c0e87addc0",
@@ -6439,7 +6833,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cec64c2f6b8e8d0b7c6caa09",
@@ -6456,7 +6850,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ce5efd109343725543385c94",
@@ -6473,7 +6867,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cd37f4daf2c6bec571441150",
@@ -6490,7 +6884,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cc328bfb3a278e20bc807468",
@@ -6507,7 +6901,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cbd5800fdfeaa50298721648",
@@ -6524,7 +6918,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cba4d5d5149c4b3d9ce0c1e6",
@@ -6541,7 +6935,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cb5c355da36b64b0891a4471",
@@ -6558,7 +6952,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ca000ab7a06a57a0777a815c",
@@ -6572,9 +6966,7 @@
     "eligibility": "Degrees: Bachelor's, Master's, Associate's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -6592,7 +6984,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c80c3358d21946edbaea0e73",
@@ -6609,7 +7001,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c7b33dad4d0eb591969a4a66",
@@ -6626,7 +7018,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c784f14b016f8cd5b3e4aeb9",
@@ -6643,7 +7035,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c7609cf2de7e48d5d383f6c4",
@@ -6660,7 +7052,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c632e244e1072fe40e68b057",
@@ -6677,7 +7069,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c61135eb3026d3530df4d4a7",
@@ -6694,7 +7086,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c5dd0e28ec49206a6a5de825",
@@ -6711,7 +7103,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c56a22dcc95f64aa2f2ad674",
@@ -6728,7 +7120,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c46527c8a07baac27a062267",
@@ -6745,7 +7137,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c41d6bd8473ddddc6cf820ef",
@@ -6762,7 +7154,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c2d9f52dc7ae216eeec083a1",
@@ -6779,7 +7171,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c2920a0c2aab2f8fc9196b5e",
@@ -6796,7 +7188,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c2574ad299514008dec09200",
@@ -6813,7 +7205,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c24bcf855a76b482589ce019",
@@ -6860,7 +7252,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bf20bb7328764d34606bb3c3",
@@ -6877,7 +7269,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bdcb606bfc99fe06992a2aac",
@@ -6894,7 +7286,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bdc5880d8bd524c935f5bbd6",
@@ -6911,7 +7303,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bd28da0942fc6f951aad60f1",
@@ -6928,7 +7320,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bba558720572707004420626",
@@ -6945,7 +7337,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bb8456d66b82811ce3116eec",
@@ -6962,7 +7354,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b911aedf22fed2e985df741d",
@@ -6979,7 +7371,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b8d5baebfb3ed078cfc0f62c",
@@ -6996,7 +7388,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b88d46a544f9e7bb7a96d1ae",
@@ -7013,7 +7405,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b65a3059b133632c177851b0",
@@ -7030,7 +7422,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b63ba0652b0d3d12c0b9d120",
@@ -7047,7 +7439,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b6202c127bee3ee987c05745",
@@ -7064,7 +7456,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b5d99a861eb5c98473b3801f",
@@ -7081,7 +7473,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b54cbf026e360d7bfde37d69",
@@ -7098,7 +7490,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b1cf6930f43471b6efb6e5c2",
@@ -7115,7 +7507,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b0b725c92fdc77024a9b2e0c",
@@ -7132,7 +7524,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b07537d8b81adbc14a054996",
@@ -7149,7 +7541,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aece7381d7b574f75aab36f1",
@@ -7166,7 +7558,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "acd9b030f9ee83402a919995",
@@ -7183,7 +7575,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aa93d919a5cceb0ccbafbc87",
@@ -7200,7 +7592,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aa4488a657c5358aa5ea5b29",
@@ -7217,7 +7609,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "aa26419847c40b44243c5aa9",
@@ -7234,7 +7626,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a940ea32920138a62aebdab6",
@@ -7251,7 +7643,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a8ca832a976d8030a4d927da",
@@ -7268,7 +7660,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a56a89f98e851aaa7934a602",
@@ -7285,7 +7677,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a4b66b4f004d71638927f3ef",
@@ -7302,7 +7694,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a48b308f4e96011758798b5f",
@@ -7319,7 +7711,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a3303feaf1f9e34d993b5680",
@@ -7336,7 +7728,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a2d793c8f7869896d0f97a3a",
@@ -7353,24 +7745,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "a257b98687e89e42079226d8",
-    "title": "AI/Data Science Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/2a2",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a2156ab4fb8bcaba88c2cd8d",
@@ -7387,7 +7762,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a1e8806405c62854ec73264e",
@@ -7419,24 +7794,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "9ed11f133466bb4d5da17086",
-    "title": "Web Applications Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/2a0",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9d4e13a46ff1fd5a422dd76c",
@@ -7453,7 +7811,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9d24953bdfc818483c1d9357",
@@ -7470,7 +7828,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9bb2b95c8db49739af672ceb",
@@ -7484,9 +7842,7 @@
     "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: Winter 2027, Summer 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -7504,7 +7860,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9aff738f8d7af878a2a15b37",
@@ -7521,7 +7877,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9ad2d64a0d52403f3174fcbb",
@@ -7538,7 +7894,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "99d4f8867178b47f70144b1c",
@@ -7555,24 +7911,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "99b2e104168748d88f732581",
-    "title": "Software Engineer Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/2a1",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "98ab67e5b59494cb63059b89",
@@ -7589,7 +7928,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9862e2ab6bc31b6aec22b6cc",
@@ -7606,7 +7945,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "97cdd3617e94ec973c106876",
@@ -7623,7 +7962,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "97b6fb15340ea8b6f024db13",
@@ -7640,7 +7979,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "97a0d2b61da2423b9652b46c",
@@ -7657,7 +7996,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "96f273c8507c24afed54d2f7",
@@ -7674,7 +8013,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "960bd2e24ba11f76745cc366",
@@ -7691,7 +8030,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "958ae478962866182f8c42d8",
@@ -7708,7 +8047,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "93d7059eccf14c3b335aed68",
@@ -7725,7 +8064,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "92f959b6a4aaeb2a2abf5805",
@@ -7742,7 +8081,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "92f1a51f9fcaf9d7614c3674",
@@ -7759,7 +8098,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "92eb752ead894311846a46c2",
@@ -7776,7 +8115,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9298b28edbdb83c222a41ed4",
@@ -7793,7 +8132,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "91327b05a9ce0ddb50748afb",
@@ -7810,7 +8149,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "90ffe302ee3b114cd293f1fa",
@@ -7827,7 +8166,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9050a25f5075a86b1274506e",
@@ -7844,7 +8183,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8e48dd5d2906a6255693ab2a",
@@ -7861,7 +8200,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8be87b0d3f35c938d503dcfb",
@@ -7878,24 +8217,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "8b6a628ab404acf23b2b06de",
-    "title": "Information Secruity Internship",
-    "organization": "Summit Credit Union",
-    "category": "Internship",
-    "location": "Cottage Grove, WI",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29D",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8a0df50140661b17923a7fed",
@@ -7912,7 +8234,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "89b8f8d73346e5e7bc2396a1",
@@ -7929,7 +8251,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8990dfadcbb7495785a9b76d",
@@ -7946,7 +8268,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "882ab3f91e1962219b6d1ffe",
@@ -7963,7 +8285,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "86003efc1e3a1f485e4806ca",
@@ -7980,7 +8302,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "856a65774c373fc1250e27cc",
@@ -8012,7 +8334,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "83e7a6be58ab82b2d24a53ab",
@@ -8029,7 +8351,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "82d1b8fe93420c702ced0bf8",
@@ -8046,7 +8368,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "81fd44ea8c3d88832b800129",
@@ -8060,9 +8382,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-25",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -8080,7 +8400,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7f9dc24c6ff77546c2c86249",
@@ -8097,7 +8417,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7f5f0bb793dc92094f1bd79f",
@@ -8114,7 +8434,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7e136ddf07242e1012b4486d",
@@ -8128,9 +8448,7 @@
     "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -8148,7 +8466,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "787702cceae5aa7e8aa744fa",
@@ -8165,7 +8483,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "778ef92d7a6af09f9a957e8d",
@@ -8182,7 +8500,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "76c2f3c9ff8e66390e3a8a16",
@@ -8199,7 +8517,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "75c3a57e8e21248bb697eeda",
@@ -8216,7 +8534,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "74de430341f23c4f9a4a34b9",
@@ -8233,7 +8551,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7354e19dbcd7a66d4a949c67",
@@ -8250,7 +8568,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "72a7e93ceecea6648245c368",
@@ -8267,7 +8585,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7259de6e7df494adfd4a9bb0",
@@ -8299,7 +8617,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "71a1d9772c9366ef8c491c93",
@@ -8316,7 +8634,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6faaf0c1b83be87b36eda3f6",
@@ -8333,7 +8651,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6f73613259d117a5d86d89d5",
@@ -8350,7 +8668,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6d143c60d5f7afdc2e69cce6",
@@ -8364,9 +8682,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -8399,7 +8715,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6b006b0c9bee40ec4c96ca43",
@@ -8416,7 +8732,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6a07e33444020df01f4b3431",
@@ -8433,7 +8749,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "69a585c965af5cb78a31b01e",
@@ -8450,7 +8766,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "690fc5a589dafca0f0982ec3",
@@ -8467,7 +8783,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "68ff603ecc3f1f0e695e18a2",
@@ -8484,7 +8800,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "68ebf695f7ff9f4444533d0d",
@@ -8501,7 +8817,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6817fc8af2b4ac16748e9d6c",
@@ -8518,7 +8834,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6817457cab810af954ec1e77",
@@ -8535,7 +8851,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "67959bb92fc6762f8277aae9",
@@ -8552,7 +8868,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "62d1403352c99609a62b0f79",
@@ -8569,7 +8885,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5f9f4da85798f374730b00eb",
@@ -8586,7 +8902,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5f405fe92ecb34e7b15e5213",
@@ -8603,7 +8919,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5d4ae915ad829380970ae4f0",
@@ -8620,7 +8936,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5cf806cab7ab444dff68ab04",
@@ -8637,7 +8953,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5ccf57e95a025589065d9f17",
@@ -8654,7 +8970,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5cb7789f5509a9ccfe2d34dc",
@@ -8671,7 +8987,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5bd50231738cda4384664fdf",
@@ -8688,7 +9004,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5ae6665fbfc95a854143db48",
@@ -8705,7 +9021,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "59e57d802a028549326a61ee",
@@ -8722,7 +9038,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "595e8dd3eb9d076aedb501a8",
@@ -8739,7 +9055,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "595defeded7bbd28478c1cc2",
@@ -8756,7 +9072,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "56a17ba94332ef625d2953ae",
@@ -8773,7 +9089,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "55fc48e3b00d7086359b03c5",
@@ -8790,7 +9106,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "55c3baa6fafc3da9b1112e34",
@@ -8804,9 +9120,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-25",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -8824,7 +9138,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "50d9fab35c68bea1557de9a6",
@@ -8841,7 +9155,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "50ac535ecf40f348dc16de1f",
@@ -8858,7 +9172,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4ee21ed8dbc0b72e823b9543",
@@ -8875,7 +9189,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4ead6d8be714c50eea202275",
@@ -8892,7 +9206,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4b0f5fe9bf53ad02fa3c7372",
@@ -8909,7 +9223,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4b0e6b8b8d8570d963156a65",
@@ -8926,7 +9240,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4a2786301f7079500ae12607",
@@ -8943,7 +9257,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4984efaec46f511ee9b6e0fa",
@@ -8960,7 +9274,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "48bb366b6100d219db187628",
@@ -8977,7 +9291,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "48a238af5dcd0d55f7bf5091",
@@ -8994,7 +9308,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "477de9585782a23eeb9286ec",
@@ -9011,7 +9325,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "46d7c7cb59434f7eb59eeecf",
@@ -9028,7 +9342,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "45618c4b41dfbe1f93d528cc",
@@ -9045,7 +9359,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4401013fee8bd3b01f7280a2",
@@ -9062,24 +9376,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "42e6745c3e85b2cf812d10d7",
-    "title": "Software AI Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29Z",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4165c68a5b3c9d90f7993e60",
@@ -9096,7 +9393,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "415b7ec24c959b95434faf20",
@@ -9110,9 +9407,7 @@
     "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -9130,7 +9425,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3febcf0f1971d2416269fcb1",
@@ -9147,7 +9442,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3fcb16704cb9bc1ef83c5a89",
@@ -9179,7 +9474,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3d1028023184e3270002a76b",
@@ -9196,7 +9491,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3cc11fb84ca53f31572e2258",
@@ -9213,7 +9508,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3c7ed4cec5202452df82cc4a",
@@ -9230,7 +9525,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3baaa5d0417f28ce80ef7547",
@@ -9247,7 +9542,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3b1dfe2aa3576161c8bfd4b9",
@@ -9264,7 +9559,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3a632558558104f58dfb12d5",
@@ -9281,7 +9576,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "37acb1f68d14ee26a6ae015a",
@@ -9298,7 +9593,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3682481373da594349453f73",
@@ -9315,7 +9610,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "364f449481466b13bd1a6ad9",
@@ -9332,7 +9627,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "34d8a80bedbb55785084d577",
@@ -9349,7 +9644,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "33f5aba4e7a9d2fa9d055268",
@@ -9366,7 +9661,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "32b19f051475b901ddd803bc",
@@ -9383,7 +9678,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3284c0a8ee4ec7ade8293f34",
@@ -9400,7 +9695,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2d6e7b0c0d458e6e5aa089a5",
@@ -9417,7 +9712,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2cd70ad1942768d6bbff30ae",
@@ -9434,7 +9729,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2c2722b59360b790ffe3fcd4",
@@ -9451,7 +9746,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2b87a85e2bca349739553548",
@@ -9468,7 +9763,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2b7b6f120a7d890886c6b223",
@@ -9485,7 +9780,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2b4b6f769f74da6e103127c3",
@@ -9499,9 +9794,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-25",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -9519,7 +9812,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "252d6ce3c4ea358344ba9e46",
@@ -9536,7 +9829,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "24c9f060e2cebb0e45798564",
@@ -9568,7 +9861,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "22b03dc3b1e9d28f3906cd53",
@@ -9585,7 +9878,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2115f472e2249f3a7b7c0c26",
@@ -9602,7 +9895,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2012c1c8d873f7caa70ba4f9",
@@ -9619,7 +9912,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1fda09c98388fb47a0f8cdea",
@@ -9636,7 +9929,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1efa23bdd9d1b53fe5efcaa6",
@@ -9653,7 +9946,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1d2c73f5e40015f3a4211e80",
@@ -9670,7 +9963,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1b2dd8fa56a55ec18cde6471",
@@ -9687,7 +9980,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "195b45ec519c9a353419069c",
@@ -9701,9 +9994,7 @@
     "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
     "published_date": "2026-12-26",
     "first_seen": "2026-12-26",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
+    "active_sources": [],
     "last_seen": "2026-12-31"
   },
   {
@@ -9721,7 +10012,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "18be6abad210182d2e51cad3",
@@ -9738,7 +10029,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "158956b239c994209201d478",
@@ -9755,7 +10046,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1525a8d35c09cb20af5f13e1",
@@ -9772,7 +10063,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1416797fcec6212eb8cb9d72",
@@ -9789,7 +10080,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "13e7e4f6d0b78b73e2c66d07",
@@ -9806,7 +10097,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "122c6373531b0cc74676ba97",
@@ -9823,7 +10114,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "10fffec8ec416b311050267a",
@@ -9840,7 +10131,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "10cecad5d4fbea1711bd4a10",
@@ -9857,7 +10148,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0ffb21dbcc0d7dfcb66fe93f",
@@ -9874,7 +10165,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0e9061e629bff05f72dad60f",
@@ -9891,7 +10182,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0d90eab383d11529e067fcf5",
@@ -9908,7 +10199,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0d110805fe6e6e0400bb5b87",
@@ -9925,7 +10216,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0cbba9e9204f8d57eccfbc31",
@@ -9942,7 +10233,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0b18231093d7fd3c56548298",
@@ -9959,7 +10250,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "087b7d5e973fd5802a2f5c63",
@@ -9976,7 +10267,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0871587c735d9b40ebead8ae",
@@ -9993,7 +10284,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "07b96972c02e6c4176509f08",
@@ -10010,7 +10301,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0781798a7f601dbd254bc52c",
@@ -10027,7 +10318,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "075f65826a8d94a1011ea96f",
@@ -10044,7 +10335,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0592c0714aba702d9e6bf080",
@@ -10061,7 +10352,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "05127ec5438984bc090edda7",
@@ -10078,7 +10369,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "050115088fbfa11f50bc8500",
@@ -10110,7 +10401,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "03a61cd5c6a78696385c4713",
@@ -10142,7 +10433,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "02531acea9e6cb316806e654",
@@ -10159,24 +10450,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "012b9787a26f32a1b6ce4019",
-    "title": "Core Developer Intern",
-    "organization": "Chartway Federal Credit Union",
-    "category": "Internship",
-    "location": "Virginia Beach, VA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29X",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-26",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ff28dfef89faf4a0ea55a8ad",
@@ -10193,7 +10467,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f95157b11d824d2594c5100e",
@@ -10210,7 +10484,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f3b23890f07ae76d7af646fb",
@@ -10227,7 +10501,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f300cab82fe1fab95b77e058",
@@ -10244,7 +10518,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f24d32a44e2c92b95f70373d",
@@ -10261,7 +10535,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "f0c3fbffcdfd5fbeb81e4276",
@@ -10278,7 +10552,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "eaa015ac1c12509807b75b4f",
@@ -10295,7 +10569,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e8102448627e35627d9ea786",
@@ -10312,7 +10586,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e6d8cfb304e92ed3490cde82",
@@ -10329,24 +10603,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "e5cb711d3a29f0c2354dae0f",
-    "title": "Cybersecurity Program Intern, Enterprise",
-    "organization": "Fannie Mae",
-    "category": "Internship",
-    "location": "Reston, VA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/297",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Does Not Offer Sponsorship; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e16ba6f59d8a6b65e49982b0",
@@ -10363,7 +10620,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "e06877380f54bf5d0c92b49f",
@@ -10380,7 +10637,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "df73a39d8f8127b2f625b655",
@@ -10397,7 +10654,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "dd1ff1bbbc0c2b931ebc330f",
@@ -10414,24 +10671,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "d944e2ed4b67911f406c0400",
-    "title": "Applied Scientist Intern, CV & Sensor Fusion",
-    "organization": "Evolv Technologies",
-    "category": "Internship",
-    "location": "Waltham, MA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/298",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d92c2fcf477dad46e514f5de",
@@ -10448,7 +10688,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d5fb807d85b2014ca1563087",
@@ -10465,7 +10705,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d0dab6b90fda3f90e0a5a32f",
@@ -10482,7 +10722,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "d0bdff5719b7e8141f755e73",
@@ -10499,7 +10739,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cc7e03f4bb02bb3a043d3f42",
@@ -10516,7 +10756,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "cacd75610a96bcf8757127ac",
@@ -10548,7 +10788,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c79d4105109df71984d4b31c",
@@ -10565,7 +10805,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c57d92805211590604d86cd1",
@@ -10582,7 +10822,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c1c6c9cc8d45fcbb15ca0101",
@@ -10599,7 +10839,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "c17e442b1b5ba21b77830316",
@@ -10616,7 +10856,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bfbcf83993b074e533c32a4f",
@@ -10648,7 +10888,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "bd1629f737f2fe4e216014ff",
@@ -10665,22 +10905,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "bc68c430b45b8d3ef83bffa7",
-    "title": "Data & AI Intern",
-    "organization": "Dalio Family Office",
-    "category": "Internship",
-    "location": "New York, NY",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29x",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [],
-    "last_seen": "2026-12-30"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "ba009f1ba472c2f56385f278",
@@ -10697,7 +10922,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "b829f5ed3b078233659408c0",
@@ -10729,24 +10954,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "b3471808790953d6ab464e81",
-    "title": "IT Intern - EAPS Integration",
-    "organization": "Public Service Enterprise Group",
-    "category": "Internship",
-    "location": "Newark, NJ",
-    "deadline": "",
-    "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "a63e36edbd0448e56f0b61e7",
@@ -10763,41 +10971,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "a607248ba89bfc5bff36a1c3",
-    "title": "Quantitative Researcher Intern",
-    "organization": "Point72",
-    "category": "Internship",
-    "location": "London, UK; Paris, France; Hong Kong",
-    "deadline": "",
-    "url": "https://boards.greenhouse.io/point72/jobs/8999284002",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: Spring 2027, Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "a2abd3139b07283d49083c66",
-    "title": "Information Risk Management Intern",
-    "organization": "Trinity",
-    "category": "Internship",
-    "location": "Dallas, TX",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29y",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9fcc5810f4f905fe2ed45cdd",
@@ -10814,7 +10988,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9f30c99066ee0777bdb0ded9",
@@ -10831,7 +11005,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9ce3a7d7e86e0c3f7181081e",
@@ -10848,7 +11022,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9b678ffdc2c52d6b59dfd369",
@@ -10865,7 +11039,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "9616f008a363b572ddc0b988",
@@ -10882,7 +11056,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8dedbb467906054b02d3b539",
@@ -10899,7 +11073,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8d693fc413f2e23afb85bf2b",
@@ -10916,7 +11090,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "8cc78d0231c2ec71ed4a75a3",
@@ -10933,7 +11107,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "88969eb2b011e4ff99d9aa7d",
@@ -10950,7 +11124,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "82f0994e62acf9e06fb8bf6d",
@@ -10967,7 +11141,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7ee64133e66b4dcaf24264ba",
@@ -10984,7 +11158,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "7804dcf6011a22f9bf85258d",
@@ -11001,7 +11175,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "762d52500dda7353a819667b",
@@ -11018,7 +11192,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "75bb3441d19adde7dc635c66",
@@ -11035,7 +11209,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "707a85f163f8b8b1f9054dc8",
@@ -11052,24 +11226,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "6f847e46b9880b658eac54a2",
-    "title": "Sales AI and Analytics Intern",
-    "organization": "ASICS",
-    "category": "Internship",
-    "location": "Irvine, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29A",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "69d29f779089f5437d73fd9c",
@@ -11086,7 +11243,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6953b31b4cbded9a969df136",
@@ -11103,7 +11260,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "6579f6e65dcf317420c7596b",
@@ -11120,7 +11277,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5dee06feba1644f6aa6b4470",
@@ -11152,7 +11309,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "57ef62373af596a6e55abc8f",
@@ -11184,7 +11341,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5513a01976944f863d763894",
@@ -11201,7 +11358,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "5136a31a310acd22aed7611d",
@@ -11218,7 +11375,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "4c982f8de47f505d384b70c5",
@@ -11235,7 +11392,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "465c137aac8661b17ee277fc",
@@ -11267,7 +11424,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "44a75acb0bfdcc784ba39f7d",
@@ -11284,7 +11441,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "42abc6598d27679e6bfdb954",
@@ -11301,7 +11458,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "41bb9191fce1d1a4823497b0",
@@ -11318,22 +11475,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "41bae0f2ccddd11198e44cb0",
-    "title": "Data Analytics Intern",
-    "organization": "Kaiser Permanente",
-    "category": "Internship",
-    "location": "Tustin, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/290",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [],
-    "last_seen": "2026-12-29"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3aadfc1e2bd8381d7e7b5524",
@@ -11365,7 +11507,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "34412713ad11bc8dfb65845c",
@@ -11382,7 +11524,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "324333ff0f38fef859dfb4b9",
@@ -11399,7 +11541,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "3147e8063a17253092e7fdd7",
@@ -11431,24 +11573,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "2d27706c37b6f9d9e6325749",
-    "title": "Technology Solutions Intern",
-    "organization": "Hewlett Packard Enterprise",
-    "category": "Internship",
-    "location": "Sunnyvale, CA",
-    "deadline": "",
-    "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2c4b91968cef03febd284637",
@@ -11465,7 +11590,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2a5c9473389ff8340029e3f2",
@@ -11482,7 +11607,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "282a30c988e3531fe34e9327",
@@ -11499,7 +11624,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "277cf124a13f919c13dd88fc",
@@ -11516,7 +11641,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2602ca4e4f08a4ee6ebfd1fe",
@@ -11533,7 +11658,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "25bc940cce56229128b3fef1",
@@ -11550,7 +11675,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "23d96e401ef70ae31d4e8db6",
@@ -11567,7 +11692,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "2359a075b82baf1ab8ede865",
@@ -11584,7 +11709,7 @@
     "active_sources": [
       "Vansh & Ouckah Summer 2027 internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "199bed10a94ec07ac48931bd",
@@ -11601,24 +11726,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "199828f5db02637609b0625a",
-    "title": "IT Intern, EAPS Integration",
-    "organization": "Public Service Enterprise Group",
-    "category": "Internship",
-    "location": "Newark, NJ",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28X",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "1546c9923ebe164c1a5deedd",
@@ -11635,7 +11743,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "14f5f077406bd3e828ddeb29",
@@ -11652,24 +11760,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "13901687d57c1f7fc3b3534e",
-    "title": "Generative Artificial Intelligence & Machine Learning Intern",
-    "organization": "Linde",
-    "category": "Internship",
-    "location": "Tonawanda, NY",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/29z",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "125ec6a034d7c3180292ad79",
@@ -11686,7 +11777,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "11e9cf40b2d19739721b2fda",
@@ -11703,7 +11794,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0e62d36e0932b62c1d23664d",
@@ -11721,21 +11812,6 @@
     "last_seen": "2026-12-30"
   },
   {
-    "id": "0dafbb6b87abed403319fa0e",
-    "title": "Computational Physicist Intern",
-    "organization": "Type One Energy",
-    "category": "Internship",
-    "location": "Vancouver, BC, Canada",
-    "deadline": "",
-    "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-25",
-    "active_sources": [],
-    "last_seen": "2026-12-25"
-  },
-  {
     "id": "070c30d77cc33228eeb1bc4d",
     "title": "Data Quality Co-op",
     "organization": "LG Energy Solution Vertech",
@@ -11750,7 +11826,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "06ef899e5cd0681b76378d37",
@@ -11767,7 +11843,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "019e93007306f5365afce396",
@@ -11784,7 +11860,7 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   },
   {
     "id": "0070b7bde2f6c21b5fbe1e01",
@@ -11801,293 +11877,6 @@
     "active_sources": [
       "Simplify and Pitt CSC internships"
     ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "fc6a19299800ae13aec402ad",
-    "title": "Data Analyst Intern",
-    "organization": "Summit Credit Union",
-    "category": "Internship",
-    "location": "Cottage Grove, WI",
-    "deadline": "",
-    "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "f3696e80af1f45db63cb6f47",
-    "title": "Performance Analytics Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, MBA; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "e99d2dc72215a6c2976d45af",
-    "title": "Enterprise Data Solutions Intern",
-    "organization": "Consumers Credit Union",
-    "category": "Internship",
-    "location": "Lake Forest, IL",
-    "deadline": "",
-    "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "df318f447193e1a0279caadf",
-    "title": "Applied Scientist Intern, CV and Sensor Fusion",
-    "organization": "Evolve Technology",
-    "category": "Internship",
-    "location": "Waltham, MA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28Q",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [],
-    "last_seen": "2026-12-30"
-  },
-  {
-    "id": "da923340bf900405e760928d",
-    "title": "Applied Scientist Intern - CV & Sensor Fusion",
-    "organization": "Evolve Technology",
-    "category": "Internship",
-    "location": "Waltham, MA",
-    "deadline": "",
-    "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "d37cc6cc32d2a1199eece43e",
-    "title": "Software AI Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "c0dec6c1f68ee9a69042bcc3",
-    "title": "Electronic Systems Co-op",
-    "organization": "Cummins",
-    "category": "Internship",
-    "location": "Columbus, IN",
-    "deadline": "",
-    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: N/A; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "b9b1940b287121ebce22e3c1",
-    "title": "Information Technology Intern",
-    "organization": "Cummins",
-    "category": "Internship",
-    "location": "Columbus, IN",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28R",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "9f8d322417030eba990f834d",
-    "title": "Data Analyst Intern",
-    "organization": "Summit Credit Union",
-    "category": "Internship",
-    "location": "Cottage Grove, WI",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28P",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "82768aab0f54125d16654515",
-    "title": "Software Engineer Project Intern, AI Agent Security",
-    "organization": "ByteDance",
-    "category": "Internship",
-    "location": "San Jose, CA",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28L",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "69e6e82451631a2fbd4db934",
-    "title": "Software/Application Engineer Intern",
-    "organization": "Summit Credit Union",
-    "category": "Internship",
-    "location": "Cottage Grove, WI",
-    "deadline": "",
-    "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "54490dde93a8b2a1f1864e9f",
-    "title": "AI/Data Science Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's, PhD; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "2e27536b1dd45d09db8c9995",
-    "title": "Product Management Intern",
-    "organization": "Consumers Credit Union",
-    "category": "Internship",
-    "location": "Lake Forest, IL",
-    "deadline": "",
-    "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "1ac38cb5f3edc33cdd18778a",
-    "title": "Client Analytics and Insights Intern - Client Analytics and Insights, Totem",
-    "organization": "S&P Global",
-    "category": "Internship",
-    "location": "London, UK",
-    "deadline": "",
-    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "04a2a135507c316aaa314ae1",
-    "title": "Software AI Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "0094779a282a430dc1f53ebf",
-    "title": "Software/Application Engineer Intern",
-    "organization": "Summit Credit Union",
-    "category": "Internship",
-    "location": "Cottage Grove, WI",
-    "deadline": "",
-    "url": "https://go.vansh.nyc/28O",
-    "source_url": "https://github.com/vanshb03/Summer2027-Internships",
-    "eligibility": "Undergraduate internship feed; verify eligibility on the application page; Sponsorship: Not confirmed; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Vansh & Ouckah Summer 2027 internships"
-    ],
-    "last_seen": "2026-12-31"
-  },
-  {
-    "id": "002b0617d87e477e28ade64b",
-    "title": "Software Engineer Intern",
-    "organization": "Guardant Health",
-    "category": "Internship",
-    "location": "Palo Alto, CA",
-    "deadline": "",
-    "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
-    "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-    "eligibility": "Degrees: Bachelor's, Master's; Sponsorship: Not confirmed; Terms: Summer 2027; Verify degree, work authorization, and location on application page",
-    "published_date": "2026-12-24",
-    "first_seen": "2026-12-24",
-    "active_sources": [
-      "Simplify and Pitt CSC internships"
-    ],
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
   }
 ]

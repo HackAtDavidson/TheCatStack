@@ -26,11 +26,11 @@ Status | Organization | Opportunity | Location | Apply | Deadline
 ✅ [OPEN] | Schaeffler | Pricing Co-op | Fort Mill, SC | [Apply](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors) | Rolling / check site
 ✅ [OPEN] | Southern First Bank | Development/Programming Intern | Greenville, SC | [Apply](https://go.vansh.nyc/29h) | Rolling / check site
 ✅ [OPEN] | Southern First Bank | Information Technology Intern | Greenville, SC | [Apply](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783) | Rolling / check site
+✅ [OPEN] | Dollar Tree | Merchandising Co-op, Advanced Analytics | Chesapeake, VA | [Apply](https://go.vansh.nyc/2e4) | Rolling / check site
+✅ [OPEN] | Dollar Tree | Merchandising Intern Co-op - Advanced Analytics | Chesapeake, VA | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) | Rolling / check site
+✅ [OPEN] | Dollar Tree | Supply Chain Intern - Engineering & Analytics | Chesapeake, VA | [Apply](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) | Rolling / check site
 ✅ [OPEN] | MITRE | AI Engineer Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117620) | Rolling / check site
 ✅ [OPEN] | MITRE | AI Solutions Architect Intern | McLean, VA; Bedford, MA; San Diego, CA | [Apply](https://careers.mitre.org/us/en/job/R117733) | Rolling / check site
-✅ [OPEN] | MITRE | Data Science Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117632) | Rolling / check site
-✅ [OPEN] | MITRE | Data Science Intern | McLean, VA | [Apply](https://careers.mitre.org/us/en/job/R118209) | Rolling / check site
-✅ [OPEN] | MITRE | Generative and Agentic AI Intern | McLean, VA; Bedford, MA | [Apply](https://careers.mitre.org/us/en/job/R117796) | Rolling / check site
 <!-- END CURRENT OPPORTUNITIES -->
 
 ## Browse and use
